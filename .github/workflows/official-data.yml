@@ -12,6 +12,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  issues: write
 concurrency:
   group: morningbriefing-official-data
   cancel-in-progress: false
@@ -72,3 +73,8 @@ jobs:
           if not data['both_sources_available']:
               raise SystemExit('At least one source did not return verified data. See the saved report; secret values were not printed.')
           PY
+      - name: Record collection failure
+        if: failure()
+        run: python -m briefing alert --kind official
+        env:
+          MONITOR_TOKEN: ${{ github.token }}

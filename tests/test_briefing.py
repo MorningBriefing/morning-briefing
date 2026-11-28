@@ -191,6 +191,7 @@ class CollectorTests(unittest.TestCase):
         with patch("briefing.collectors.ecos_rows", side_effect=[[], rows]):
             collect_ecos(issue, CUTOFF)
         self.assertEqual(issue["metrics"][1]["value"], 10)
+        self.assertFalse(any(d.get("source") == "ECOS:inflation" for d in issue["diagnostics"]))
 
 class MemoryGitHub:
     def __init__(self):

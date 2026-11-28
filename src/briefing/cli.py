@@ -74,7 +74,7 @@ def main():
     check.add_argument("--date")
     check.add_argument("--attempts", type=int, default=1)
     alert = commands.add_parser("alert")
-    alert.add_argument("--kind", choices=["publish", "monitor", "monitor-test", "quality"], required=True)
+    alert.add_argument("--kind", choices=["publish", "monitor", "monitor-test", "quality", "official"], required=True)
     args = parser.parse_args()
     cfg = settings()
     repo = f"{cfg['organization']}/{cfg['hub_repository']}"

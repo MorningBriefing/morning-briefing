@@ -71,6 +71,9 @@ def collect_ecos(issue, cutoff, catalog=None):
                     metric(issue, "inflation", value=round((v / p - 1) * 100, 2), unit="%",
                            as_of=period, source="한국은행 ECOS · 소비자물가지수 총지수",
                            source_url="https://ecos.bok.or.kr/", method=f"901Y009 / 0 · ({period} 지수 {v} ÷ {previous} 지수 {p} − 1) × 100")
+                    issue["diagnostics"] = [d for d in issue["diagnostics"]
+                                            if not (d.get("source") == "ECOS:inflation"
+                                                    and d.get("code") == "series_not_unambiguously_identified")]
                     break
         except (RemoteError, KeyError, TypeError):
             diagnostic(issue, "ECOS:inflation", "cpi_yoy_unavailable")

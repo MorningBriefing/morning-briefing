@@ -6,7 +6,7 @@
 
 ChatGPT의 GitHub 연결 권한과, 매일 GitHub Actions가 사용할 발행 토큰은 별개입니다. ChatGPT에 GitHub를 연결해도 Actions의 API 키나 발행 토큰은 자동으로 등록되지 않습니다.
 
-현재 대화의 연결에서는 `MorningBriefing` 조직 저장소를 확인할 수 없었습니다. 조직이 없다는 뜻은 아닙니다. 다른 GitHub 계정으로 로그인했거나 조직이 연결 대상에 없을 수 있습니다. 사용 계정이 조직의 구성원인지 먼저 확인하세요. 토큰은 발급 계정이 가진 권한 이상을 부여하지 않습니다.
+2026-11-28 MorningBriefing 조직의 앱 설치와 코드 쓰기 권한을 확인했고, 누락된 워크플로를 복구했습니다. ECOS·EXIM 키는 조직 Secrets의 Public repositories 범위에서 실제 호출에 성공했습니다. 아래 전체 설치 절차 중 해당 두 키를 다시 등록할 필요는 없습니다. 토큰은 발급 계정이 가진 권한 이상을 부여하지 않습니다.
 
 해야 할 일은 ① 코드 업로드, ② 데이터 API 키 3개와 요약 API 키 1개 발급, ③ GitHub 발행 토큰 1개 발급, ④ 저장소 Secrets 등록, ⑤ 수동 시험, ⑥ 자동 발행 활성화 순서입니다.
 
@@ -106,7 +106,7 @@ GitHub의 최신 API는 저장소 생성에 `Repository creation: write` 대안�
 
 ## 8. GitHub에 Secret 5개 등록
 
-등록 위치는 조직 설정이 아니라 **허브 저장소**입니다.
+아래는 **허브 저장소에 직접 등록하는 방법**입니다. 조직 Secrets에 저장하고 허브 저장소 접근을 허용하는 방법도 지원합니다. 현재 ECOS·EXIM 키는 조직 수준에 등록되어 정상 작동하므로 중복 등록할 필요가 없습니다.
 
 1. `https://github.com/MorningBriefing/morning-briefing`을 엽니다.
 2. `Settings → Secrets and variables → Actions → Secrets`를 엽니다.
