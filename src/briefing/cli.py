@@ -63,6 +63,9 @@ def main():
     official = commands.add_parser("official-data")
     official.add_argument("--out", default="out/official")
     official.add_argument("--days", type=int, default=45)
+    archive = commands.add_parser("archive-official")
+    archive.add_argument("--directory", default="out/official")
+    archive.add_argument("--execute", action="store_true", help="Write a daily repository; default only previews")
     v = commands.add_parser("validate")
     v.add_argument("file")
     p = commands.add_parser("publish")
@@ -93,6 +96,14 @@ def main():
             write_report(data,args.out)
             result = {"date":data["date"],"sources":data["sources"],"usable":data["usable"],
                       "both_sources_available":data["both_sources_available"]}
+        elif args.command == "archive-official":
+            from .archive import archive_official
+            if args.execute:
+                require(os.environ.get("DAILY_REPO_ENABLED") == "true", "DAILY_REPO_ENABLED_not_true")
+                require(os.environ.get("GITHUB_REF") == "refs/heads/main", "daily_archive_requires_main")
+                require(os.environ.get("GITHUB_EVENT_NAME") in {"schedule", "workflow_dispatch"},
+                        "daily_archive_requires_scheduled_or_manual_run")
+            result = archive_official(args.directory, execute=args.execute)
         elif args.command == "validate":
             result = validate(json.loads(Path(args.file).read_text()))
         elif args.command in {"gate", "publish"}:

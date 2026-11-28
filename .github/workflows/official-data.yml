@@ -10,6 +10,12 @@ on:
   schedule:
     - cron: '0 22 * * *'
   workflow_dispatch:
+    inputs:
+      daily_repository:
+        description: 'preview: 수집·생성 예정 확인 / publish: 날짜별 저장소 생성·검증'
+        type: choice
+        options: [preview, publish]
+        default: preview
 permissions:
   contents: write
   issues: write
@@ -73,6 +79,14 @@ jobs:
           if not data['both_sources_available']:
               raise SystemExit('At least one source did not return verified data. See the saved report; secret values were not printed.')
           PY
+      - name: Preview daily repository contents without writing
+        run: python -m briefing archive-official --directory out/official
+      - name: Create or update the daily repository and verify its contents
+        if: vars.DAILY_REPO_ENABLED == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.daily_repository == 'publish'))
+        run: python -m briefing archive-official --directory out/official --execute
+        env:
+          DAILY_REPO_ENABLED: ${{ vars.DAILY_REPO_ENABLED }}
+          GH_PUBLISH_TOKEN: ${{ secrets.GH_PUBLISH_TOKEN }}
       - name: Record collection failure
         if: failure()
         run: python -m briefing alert --kind official

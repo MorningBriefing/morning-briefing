@@ -2,9 +2,11 @@
 
 **현재는 ECOS·수출입은행 두 API부터 수집·분석할 수 있습니다.** [두 소스 실행 안내](docs/OFFICIAL_DATA_KO.md) · [최신 수집·분석 결과](data/official/latest/analysis.md) · [실행 기록](https://github.com/MorningBriefing/morning-briefing/actions/workflows/official-data.yml)
 
+**매일 날짜별 저장소 생성:** [활성화 안내](docs/DAILY_REPOSITORY_KO.md). 현재 두 소스 결과만으로도 보관할 수 있습니다. `GH_PUBLISH_TOKEN`을 Secret으로 등록하고 `DAILY_REPO_ENABLED=true`를 Variable로 설정한 뒤 수동 publish 시험을 진행합니다.
+
 매일 한국 시간 07:00에 국내·글로벌 경제 브리핑을 만드는 Python 표준 라이브러리 기반 서비스입니다.
 
-**현재 운영 상태(2026-11-28):** 조직 앱 접근과 코드 쓰기 권한을 확인했고, ECOS·수출입은행 두 키를 사용한 실제 수집과 저장에 성공했습니다. 두 소스 전용 수집은 매일 07:00 KST에 예약되어 있습니다. 전체 뉴스 브리핑과 별도 날짜별 저장소 생성은 추가 키·권한 및 시험 후 활성화합니다. `preview/`는 실제 수치가 없는 초기 화면 예시입니다.
+**현재 운영 상태(2026-11-28):** 조직 앱 접근과 코드 쓰기 권한을 확인했고, ECOS·수출입은행 두 키를 사용한 실제 수집과 저장에 성공했습니다. 두 소스 전용 수집은 매일 07:00 KST에 예약되어 있습니다. 날짜별 저장소 보관 기능은 전용 토큰·스위치·시험 후 활성화합니다. 전체 뉴스 브리핑은 나머지 데이터·요약 키가 필요합니다. `preview/`는 실제 수치가 없는 초기 화면 예시입니다.
 
 ## 시작하기
 
