@@ -10,11 +10,11 @@ ECOS = "https://ecos.bok.or.kr/api"
 EXIM = "https://oapi.koreaexim.go.kr/site/program/financial/exchangeJSON"
 KRX = "https://data-dbg.krx.co.kr/svc/apis/idx"
 
-def ecos_rows(service, suffix=""):
+def ecos_rows(service, suffix="", limit=100):
     key = os.environ.get("ECOS_API_KEY")
     if not key:
         raise RemoteError(401)
-    data = json_request(f"{ECOS}/{service}/{quote(key, safe='')}/json/kr/1/100{suffix}")
+    data = json_request(f"{ECOS}/{service}/{quote(key, safe='')}/json/kr/1/{limit}{suffix}")
     if not isinstance(data, dict) or "RESULT" in data:
         raise RemoteError(422)
     rows = data.get(service, {}).get("row")
@@ -25,9 +25,9 @@ def ecos_rows(service, suffix=""):
 def normalize_name(name):
     return re.sub(r"\s+", "", name or "")
 
-def collect_ecos(issue, cutoff):
+def collect_ecos(issue, cutoff, catalog=None):
     try:
-        catalog = ecos_rows("KeyStatisticList")
+        catalog = ecos_rows("KeyStatisticList") if catalog is None else catalog
     except RemoteError:
         diagnostic(issue, "ECOS", "unavailable_or_key_missing")
         return

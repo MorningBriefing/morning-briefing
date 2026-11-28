@@ -1,0 +1,48 @@
+name: Verify daily publication
+on:
+  schedule:
+    - cron: '30 22 * * *' # Asia/Seoul 07:30
+  workflow_dispatch:
+    inputs:
+      simulate_failure:
+        description: 'true: 시험 장애를 발생시켜 실패 Issue 생성 경로를 확인'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: morningbriefing-monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    if: (vars.PUBLISH_ENABLED == 'true' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONPATH: src
+      MONITOR_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Simulated failure (expected red run)
+        if: inputs.simulate_failure == true
+        run: python -c 'raise SystemExit("Intentional monitor test failure")'
+      - name: Check public latest issue, archive and repository
+        run: python -m briefing verify-public --attempts 3
+        env:
+          GH_PUBLISH_TOKEN: ${{ secrets.GH_PUBLISH_TOKEN }}
+      - name: Open failure issue
+        if: failure()
+        env:
+          IS_TEST: ${{ inputs.simulate_failure }}
+        run: |
+          if [ "$IS_TEST" = "true" ]; then
+            python -m briefing alert --kind monitor-test
+          else
+            python -m briefing alert --kind monitor
+          fi

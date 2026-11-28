@@ -1,0 +1,74 @@
+name: Collect ECOS and EXIM
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/official-data.yml'
+      - 'src/briefing/**'
+      - 'config/**'
+      - 'tests/**'
+  schedule:
+    - cron: '0 22 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: morningbriefing-official-data
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'schedule' || vars.PUBLISH_ENABLED != 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run offline regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Collect two official sources without other API keys
+        run: python -m briefing official-data --days 45 --out out/official
+        env:
+          ECOS_API_KEY: ${{ secrets.ECOS_API_KEY }}
+          EXIM_API_KEY: ${{ secrets.EXIM_API_KEY }}
+      - name: Save public observations and analysis in repository
+        run: |
+          python - <<'PY'
+          import json, os, shutil
+          from pathlib import Path
+          data=json.loads(Path('out/official/snapshot.json').read_text())
+          target=Path('data/official/runs')/os.environ['GITHUB_RUN_ID']
+          target.parent.mkdir(parents=True,exist_ok=True)
+          shutil.copytree('out/official',target,dirs_exist_ok=True)
+          if data['usable']:
+              shutil.copytree('out/official','data/official/latest',dirs_exist_ok=True)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as f:
+              f.write(Path('out/official/analysis.md').read_text())
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/official
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update verified ECOS and EXIM observations [skip ci]'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-data-${{ github.run_id }}
+          path: out/official/
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Confirm both keys returned actual data
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data=json.loads(Path('out/official/snapshot.json').read_text())
+          if not data['both_sources_available']:
+              raise SystemExit('At least one source did not return verified data. See the saved report; secret values were not printed.')
+          PY

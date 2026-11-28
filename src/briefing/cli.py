@@ -60,6 +60,9 @@ def main():
     commands.add_parser("doctor")
     commands.add_parser("ecos-catalog")
     commands.add_parser("failure-drill")
+    official = commands.add_parser("official-data")
+    official.add_argument("--out", default="out/official")
+    official.add_argument("--days", type=int, default=45)
     v = commands.add_parser("validate")
     v.add_argument("file")
     p = commands.add_parser("publish")
@@ -84,6 +87,12 @@ def main():
             result = ecos_rows("KeyStatisticList")
         elif args.command == "failure-drill":
             result = failure_drill()
+        elif args.command == "official-data":
+            from .official import collect, write_report
+            data = collect(days=args.days)
+            write_report(data,args.out)
+            result = {"date":data["date"],"sources":data["sources"],"usable":data["usable"],
+                      "both_sources_available":data["both_sources_available"]}
         elif args.command == "validate":
             result = validate(json.loads(Path(args.file).read_text()))
         elif args.command in {"gate", "publish"}:

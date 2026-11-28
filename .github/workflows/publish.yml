@@ -1,0 +1,62 @@
+name: Publish daily briefing
+on:
+  schedule:
+    - cron: '0 22 * * *' # UTC 22:00 = 다음 날 Asia/Seoul 07:00
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+  issues: write
+concurrency:
+  group: morningbriefing-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: vars.PUBLISH_ENABLED == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PYTHONPATH: src
+      PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED }}
+      MONITOR_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Require live and failure rehearsals for this source commit
+        run: python -m briefing gate --sha "$GITHUB_SHA"
+      - run: python -m unittest discover -s tests -v
+      - name: Collect today's issue
+        run: python -m briefing build --out out
+        env:
+          ECOS_API_KEY: ${{ secrets.ECOS_API_KEY }}
+          EXIM_API_KEY: ${{ secrets.EXIM_API_KEY }}
+          KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
+          SUMMARIZER_API_KEY: ${{ secrets.SUMMARIZER_API_KEY }}
+          SUMMARY_MODEL: ${{ vars.SUMMARY_MODEL }}
+      - name: Publish repositories and update Pages
+        run: python -m briefing publish out/brief.json --sha "$GITHUB_SHA"
+        env:
+          GH_PUBLISH_TOKEN: ${{ secrets.GH_PUBLISH_TOKEN }}
+      - name: Verify public page and daily repository
+        run: python -m briefing verify-public --attempts 12
+        env:
+          GH_PUBLISH_TOKEN: ${{ secrets.GH_PUBLISH_TOKEN }}
+      - name: Open quality notice for missing verified data
+        run: |
+          if python -c 'import json,sys; sys.exit(json.load(open("out/report.json"))["quality"] != "degraded")'; then
+            python -m briefing alert --kind quality
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: published-issue-${{ github.run_id }}
+          path: out/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Record publication failure
+        if: failure()
+        run: python -m briefing alert --kind publish

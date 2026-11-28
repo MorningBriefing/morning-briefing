@@ -1,5 +1,7 @@
 # MorningBriefing
 
+**현재는 ECOS·수출입은행 두 API부터 수집·분석할 수 있습니다.** [두 소스 실행 안내](docs/OFFICIAL_DATA_KO.md) · [최신 수집·분석 결과](data/official/latest/analysis.md) · [실행 기록](https://github.com/MorningBriefing/morning-briefing/actions/workflows/official-data.yml)
+
 매일 한국 시간 07:00에 국내·글로벌 경제 브리핑을 만드는 Python 표준 라이브러리 기반 서비스입니다.
 
 **현재 패키지 상태:** 코드와 오프라인 시험을 완료했습니다. 실제 API 키 등록, GitHub 조직 업로드 및 실환경 수동 시험은 설치 후 진행해야 합니다. ZIP의 미리보기에는 검증되지 않은 실제 수치·기사가 들어 있지 않습니다. 자동 발행은 기본적으로 비활성입니다.
