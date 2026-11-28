@@ -1,0 +1,20 @@
+[
+  {"country":"KR","publisher":"연합뉴스","url":"https://www.yna.co.kr/rss/economy.xml","hosts":["yna.co.kr"]},
+  {"country":"KR","publisher":"한국경제","url":"https://www.hankyung.com/feed/economy","hosts":["hankyung.com"]},
+  {"country":"KR","publisher":"매일경제","url":"https://www.mk.co.kr/rss/30100041/","hosts":["mk.co.kr"]},
+  {"country":"KR","publisher":"뉴시스","url":"https://www.newsis.com/RSS/economy.xml","hosts":["newsis.com"]},
+  {"country":"KR","publisher":"이투데이","url":"https://rss.etoday.co.kr/eto/economy_news.xml","hosts":["etoday.co.kr"]},
+  {"country":"KR","publisher":"헤럴드경제","url":"https://biz.heraldcorp.com/rss/google/newsAll","hosts":["heraldcorp.com"]},
+  {"country":"KR","publisher":"머니투데이","url":"https://rss.mt.co.kr/mt_news.xml","hosts":["mt.co.kr"]},
+  {"country":"US","publisher":"CNBC","url":"https://www.cnbc.com/id/20910258/device/rss/rss.html","hosts":["cnbc.com"]},
+  {"country":"US","publisher":"NPR","url":"https://feeds.npr.org/1017/rss.xml","hosts":["npr.org"]},
+  {"country":"US","publisher":"The New York Times","url":"https://rss.nytimes.com/services/xml/rss/nyt/Business.xml","hosts":["nytimes.com"]},
+  {"country":"GB","publisher":"BBC","url":"https://feeds.bbci.co.uk/news/business/rss.xml","hosts":["bbc.co.uk","bbc.com"]},
+  {"country":"GB","publisher":"The Guardian","url":"https://www.theguardian.com/uk/business/rss","hosts":["theguardian.com"]},
+  {"country":"FR","publisher":"Le Monde","url":"https://www.lemonde.fr/economie/rss_full.xml","hosts":["lemonde.fr"]},
+  {"country":"FR","publisher":"France 24","url":"https://www.france24.com/fr/economie/rss","hosts":["france24.com"]},
+  {"country":"FR","publisher":"franceinfo","url":"https://www.franceinfo.fr/economie.rss","hosts":["franceinfo.fr","francetvinfo.fr"]},
+  {"country":"AU","publisher":"ABC Australia","url":"https://www.abc.net.au/news/feed/51892/rss.xml","hosts":["abc.net.au"]},
+  {"country":"AU","publisher":"The Guardian Australia","url":"https://www.theguardian.com/au/business/rss","hosts":["theguardian.com"]},
+  {"country":"AU","publisher":"SBS Australia","url":"https://www.sbs.com.au/news/topic/business/feed","hosts":["sbs.com.au"]}
+]

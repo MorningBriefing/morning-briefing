@@ -1,0 +1,41 @@
+test_ecos_cpi_yoy_uses_same_series_year_earlier (test_briefing.CollectorTests.test_ecos_cpi_yoy_uses_same_series_year_earlier) ... ok
+test_ecos_index_not_mislabelled_as_inflation (test_briefing.CollectorTests.test_ecos_index_not_mislabelled_as_inflation) ... ok
+test_fx_holiday_and_previous_fixing (test_briefing.CollectorTests.test_fx_holiday_and_previous_fixing) ... ok
+test_fx_invalid_key_leaves_blank (test_briefing.CollectorTests.test_fx_invalid_key_leaves_blank) ... ok
+test_krx_matches_exact_index_and_returned_date (test_briefing.CollectorTests.test_krx_matches_exact_index_and_returned_date) ... ok
+test_krx_mismatched_date_rejected (test_briefing.CollectorTests.test_krx_mismatched_date_rejected) ... ok
+test_dead_providers_block_live_rehearsal (test_briefing.CoreTests.test_dead_providers_block_live_rehearsal) ... ok
+test_demo_cannot_publish (test_briefing.CoreTests.test_demo_cannot_publish) ... ok
+test_empty_issue_has_all_required_slots (test_briefing.CoreTests.test_empty_issue_has_all_required_slots) ... ok
+test_failure_drill_detects_missing_evidence (test_briefing.CoreTests.test_failure_drill_detects_missing_evidence) ... ok
+test_future_date_rejected (test_briefing.CoreTests.test_future_date_rejected) ... ok
+test_kst_rollover_and_cutoff (test_briefing.CoreTests.test_kst_rollover_and_cutoff) ... ok
+test_link_tracking_removed (test_briefing.CoreTests.test_link_tracking_removed) ... ok
+test_metric_requires_source_and_time (test_briefing.CoreTests.test_metric_requires_source_and_time) ... ok
+test_non_finite_and_missing_never_zero (test_briefing.CoreTests.test_non_finite_and_missing_never_zero) ... ok
+test_feed_html_is_escaped (test_briefing.MarkupTests.test_feed_html_is_escaped) ... ok
+test_preview_is_safe_responsive_and_contains_exactly_25_article_slots (test_briefing.MarkupTests.test_preview_is_safe_responsive_and_contains_exactly_25_article_slots) ... ok
+test_domestic_publishers_must_differ (test_briefing.NewsTests.test_domestic_publishers_must_differ) ... ok
+test_future_and_undated_and_stale_rejected (test_briefing.NewsTests.test_future_and_undated_and_stale_rejected) ... ok
+test_independent_verifier_can_reject_summary (test_briefing.NewsTests.test_independent_verifier_can_reject_summary) ... ok
+test_new_numbers_and_unsupported_evidence_rejected (test_briefing.NewsTests.test_new_numbers_and_unsupported_evidence_rejected) ... ok
+test_non_publisher_link_rejected (test_briefing.NewsTests.test_non_publisher_link_rejected) ... ok
+test_policy_in_three_languages (test_briefing.NewsTests.test_policy_in_three_languages) ... ok
+test_rss_forecast_rejected_before_summary (test_briefing.NewsTests.test_rss_forecast_rejected_before_summary) ... ok
+test_rss_metadata (test_briefing.NewsTests.test_rss_metadata) ... ok
+test_wrong_global_language_rejected (test_briefing.NewsTests.test_wrong_global_language_rejected) ... ok
+test_all_empty_issue_never_replaces_existing_publication (test_briefing.PublicationTests.test_all_empty_issue_never_replaces_existing_publication) ... ok
+test_atomic_update_retries_conflict_without_force (test_briefing.PublicationTests.test_atomic_update_retries_conflict_without_force) ... ok
+test_daily_create_is_idempotent (test_briefing.PublicationTests.test_daily_create_is_idempotent) ... ok
+test_daily_write_failure_never_changes_hub (test_briefing.PublicationTests.test_daily_write_failure_never_changes_hub) ... ok
+test_foreign_pages_configuration_is_not_overwritten (test_briefing.PublicationTests.test_foreign_pages_configuration_is_not_overwritten) ... ok
+test_gate_requires_both_live_and_failure_drill_same_sha (test_briefing.PublicationTests.test_gate_requires_both_live_and_failure_drill_same_sha) ... ok
+test_public_roundtrip_verifies_home_archive_and_daily_commit (test_briefing.PublicationTests.test_public_roundtrip_verifies_home_archive_and_daily_commit) ... ok
+test_same_date_reuses_repo_and_archive_preserves_previous_issue (test_briefing.PublicationTests.test_same_date_reuses_repo_and_archive_preserves_previous_issue) ... ok
+test_stale_public_page_detected (test_briefing.PublicationTests.test_stale_public_page_detected) ... ok
+test_unrelated_daily_repo_is_not_overwritten (test_briefing.PublicationTests.test_unrelated_daily_repo_is_not_overwritten) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.026s
+
+OK

@@ -1,0 +1,29 @@
+{
+  "valid": true,
+  "quality": "degraded",
+  "date": "2026-11-28",
+  "verified_metrics": 0,
+  "missing_metrics": [
+    "base_rate",
+    "inflation",
+    "gdp",
+    "unemployment",
+    "USD",
+    "EUR",
+    "JPY(100)",
+    "CNH",
+    "GBP",
+    "AUD",
+    "KOSPI",
+    "KOSDAQ"
+  ],
+  "articles": {
+    "KR": 0,
+    "US": 0,
+    "GB": 0,
+    "FR": 0,
+    "AU": 0
+  },
+  "diagnostics": [],
+  "content_sha256": "1bd5e6c4ac3397516fdd903623d0f3bc20656e54f1a43b4bf0d77fd0a052b52e"
+}

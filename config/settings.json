@@ -1,0 +1,18 @@
+{
+  "organization": "MorningBriefing",
+  "hub_repository": "morning-briefing",
+  "pages_branch": "gh-pages",
+  "timezone": "Asia/Seoul",
+  "publication_hour": 7,
+  "news_window_hours": 48,
+  "max_summary_attempts_per_country": 18,
+  "summary_model": "gpt-4.1-mini",
+  "fx_lookback_days": 20,
+  "market_lookback_days": 20,
+  "ecos_aliases": {
+    "base_rate": ["한국은행 기준금리"],
+    "inflation": ["소비자물가상승률", "소비자물가지수(전년동월대비)", "소비자물가상승률(전년동월대비)"],
+    "gdp": ["경제성장률(실질, 계절조정 전기대비)", "경제성장률(실질,계절조정전기대비)"],
+    "unemployment": ["실업률"]
+  }
+}

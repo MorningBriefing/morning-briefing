@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "mode": "demo",
+  "cutoff": "2026-11-28T07:00:00+09:00",
+  "generated_at": "2026-11-28T17:35:59.859229+09:00",
+  "metrics": [
+    {
+      "id": "base_rate",
+      "label": "한국은행 기준금리",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    },
+    {
+      "id": "inflation",
+      "label": "소비자물가 상승률 · 전년동월비",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    },
+    {
+      "id": "gdp",
+      "label": "실질 GDP 성장률 · 계절조정 전기비",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    },
+    {
+      "id": "unemployment",
+      "label": "실업률",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    },
+    {
+      "id": "USD",
+      "label": "USD/KRW",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    },
+    {
+      "id": "EUR",
+      "label": "EUR/KRW",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    },
+    {
+      "id": "JPY(100)",
+      "label": "100 JPY/KRW",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    },
+    {
+      "id": "CNH",
+      "label": "CNH/KRW",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    },
+    {
+      "id": "GBP",
+      "label": "GBP/KRW",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    },
+    {
+      "id": "AUD",
+      "label": "AUD/KRW",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    },
+    {
+      "id": "KOSPI",
+      "label": "코스피 직전 거래일 마감",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    },
+    {
+      "id": "KOSDAQ",
+      "label": "코스닥 직전 거래일 마감",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    }
+  ],
+  "news": {
+    "KR": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "US": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "GB": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "FR": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "AU": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "diagnostics": []
+}
