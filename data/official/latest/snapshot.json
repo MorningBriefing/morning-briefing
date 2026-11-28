@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "kind": "official-sources-only",
-  "collected_at": "2026-11-28T18:34:02.072336+09:00",
+  "collected_at": "2026-11-28T18:37:03.508233+09:00",
   "date": "2026-11-28",
-  "source_commit": "47a4ebbb843c9acfd23ca7ac8f4d6748a0685ea8",
+  "source_commit": "1462552ddc73b14c5045505e9aaf952e159a1686",
   "sources": {
     "ECOS": {
       "key_present": true,
@@ -5053,12 +5053,7 @@
       }
     }
   ],
-  "diagnostics": [
-    {
-      "source": "ECOS:inflation",
-      "code": "series_not_unambiguously_identified"
-    }
-  ],
+  "diagnostics": [],
   "rate_analysis": {
     "start": "20251127",
     "end": "20261126",
