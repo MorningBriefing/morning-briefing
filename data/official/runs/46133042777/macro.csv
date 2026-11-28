@@ -1,0 +1,5 @@
+﻿id,label,value,unit,as_of,source,source_url,change,change_percent,previous_as_of,method
+base_rate,한국은행 기준금리,,,,,,,,,
+inflation,소비자물가 상승률 · 전년동월비,,,,,,,,,
+gdp,실질 GDP 성장률 · 계절조정 전기비,,,,,,,,,
+unemployment,실업률,,,,,,,,,

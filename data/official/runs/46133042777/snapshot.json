@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "kind": "official-sources-only",
+  "collected_at": "2026-11-28T19:00:09.149176+09:00",
+  "date": "2026-11-28",
+  "source_commit": "e1069a4def2ee37216c0394f59abe129167ae34e",
+  "sources": {
+    "ECOS": {
+      "key_present": true,
+      "available": false,
+      "records": 0,
+      "error": "api_error_0"
+    },
+    "EXIM": {
+      "key_present": true,
+      "available": false,
+      "records": 0,
+      "requested_calendar_days": 45,
+      "failed_requests": 45,
+      "errors": [
+        "request_failed"
+      ]
+    }
+  },
+  "macro": [
+    {
+      "id": "base_rate",
+      "label": "한국은행 기준금리",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    },
+    {
+      "id": "inflation",
+      "label": "소비자물가 상승률 · 전년동월비",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    },
+    {
+      "id": "gdp",
+      "label": "실질 GDP 성장률 · 계절조정 전기비",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    },
+    {
+      "id": "unemployment",
+      "label": "실업률",
+      "value": null,
+      "unit": "",
+      "as_of": null,
+      "source": null,
+      "source_url": null,
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": null
+    }
+  ],
+  "ecos_catalog": [],
+  "rate_history": [],
+  "cpi_history": [],
+  "fx_history": [],
+  "fx": [
+    {
+      "currency": "USD",
+      "latest": null
+    },
+    {
+      "currency": "EUR",
+      "latest": null
+    },
+    {
+      "currency": "JPY(100)",
+      "latest": null
+    },
+    {
+      "currency": "CNH",
+      "latest": null
+    },
+    {
+      "currency": "GBP",
+      "latest": null
+    },
+    {
+      "currency": "AUD",
+      "latest": null
+    }
+  ],
+  "diagnostics": [
+    {
+      "source": "ECOS",
+      "series": "rate_history",
+      "error": "api_error_0"
+    },
+    {
+      "source": "ECOS",
+      "series": "cpi_history",
+      "error": "api_error_0"
+    }
+  ],
+  "rate_analysis": null,
+  "cpi_analysis": null,
+  "usable": false,
+  "both_sources_available": false
+}
