@@ -1,0 +1,5 @@
+﻿id,label,value,unit,as_of,source,source_url,change,change_percent,previous_as_of,method
+base_rate,한국은행 기준금리,3.25,%,20261202,한국은행 ECOS · 한국은행 기준금리,https://ecos.bok.or.kr/,,,,"KeyStatisticList · 최신 공표치, 수집 시각 기준"
+inflation,소비자물가 상승률 · 전년동월비,2.73,%,202611,한국은행 ECOS · 소비자물가지수 총지수,https://ecos.bok.or.kr/,,,,901Y009 / 0 · (202611 지수 120.4 ÷ 202511 지수 117.2 − 1) × 100
+gdp,실질 GDP 성장률 · 계절조정 전기비,1.0,%,2026Q3,"한국은행 ECOS · 경제성장률(실질, 계절조정 전기대비)",https://ecos.bok.or.kr/,,,,"KeyStatisticList · 최신 공표치, 수집 시각 기준"
+unemployment,실업률,2.0,%,202610,한국은행 ECOS · 실업률,https://ecos.bok.or.kr/,,,,"KeyStatisticList · 최신 공표치, 수집 시각 기준"
