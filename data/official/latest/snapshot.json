@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "kind": "official-sources-only",
-  "collected_at": "2026-12-10T19:07:27.872996+09:00",
-  "date": "2026-12-10",
-  "source_commit": "75d11131267c33fa6bb36186f4843769a78f71b3",
+  "collected_at": "2026-12-11T20:22:03.760792+09:00",
+  "date": "2026-12-11",
+  "source_commit": "da1beff5b6f04756428f1fcb60aa50d63c4a2bc9",
   "sources": {
     "ECOS": {
       "key_present": true,
@@ -24,7 +24,7 @@
       "label": "한국은행 기준금리",
       "value": 3.25,
       "unit": "%",
-      "as_of": "20261208",
+      "as_of": "20261209",
       "source": "한국은행 ECOS · 한국은행 기준금리",
       "source_url": "https://ecos.bok.or.kr/",
       "change": null,
@@ -77,56 +77,56 @@
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "한국은행 기준금리",
       "DATA_VALUE": "3.25",
-      "CYCLE": "20261208",
+      "CYCLE": "20261209",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "콜금리(익일물)",
-      "DATA_VALUE": "3.244",
-      "CYCLE": "20261209",
+      "DATA_VALUE": "3.299",
+      "CYCLE": "20261210",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "KORIBOR(3개월)",
       "DATA_VALUE": "3.69",
-      "CYCLE": "20261210",
+      "CYCLE": "20261211",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "CD수익률(91일)",
       "DATA_VALUE": "3.42",
-      "CYCLE": "20261210",
+      "CYCLE": "20261211",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "통안증권수익률(364일)",
-      "DATA_VALUE": "3.683",
-      "CYCLE": "20261210",
+      "DATA_VALUE": "3.659",
+      "CYCLE": "20261211",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "국고채수익률(3년)",
-      "DATA_VALUE": "3.628",
-      "CYCLE": "20261210",
+      "DATA_VALUE": "3.555",
+      "CYCLE": "20261211",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "국고채수익률(5년)",
-      "DATA_VALUE": "3.682",
-      "CYCLE": "20261210",
+      "DATA_VALUE": "3.598",
+      "CYCLE": "20261211",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "회사채수익률(3년,AA-)",
-      "DATA_VALUE": "4.313",
-      "CYCLE": "20261210",
+      "DATA_VALUE": "4.248",
+      "CYCLE": "20261211",
       "UNIT_NAME": "%"
     },
     {
@@ -202,43 +202,43 @@
     {
       "CLASS_NAME": "환율",
       "KEYSTAT_NAME": "원/달러 환율(종가)",
-      "DATA_VALUE": "1321.2",
-      "CYCLE": "20261210",
+      "DATA_VALUE": "1327.7",
+      "CYCLE": "20261211",
       "UNIT_NAME": "원"
     },
     {
       "CLASS_NAME": "환율",
       "KEYSTAT_NAME": "원/엔(100엔) 환율(매매기준율)",
-      "DATA_VALUE": "819.44",
-      "CYCLE": "20261210",
+      "DATA_VALUE": "816.53",
+      "CYCLE": "20261211",
       "UNIT_NAME": "원"
     },
     {
       "CLASS_NAME": "환율",
       "KEYSTAT_NAME": "원/유로 환율(매매기준율)",
-      "DATA_VALUE": "1437.48",
-      "CYCLE": "20261210",
+      "DATA_VALUE": "1420.29",
+      "CYCLE": "20261211",
       "UNIT_NAME": "원"
     },
     {
       "CLASS_NAME": "환율",
       "KEYSTAT_NAME": "원/위안 환율(종가)",
-      "DATA_VALUE": "198.02",
-      "CYCLE": "20261210",
+      "DATA_VALUE": "198.75",
+      "CYCLE": "20261211",
       "UNIT_NAME": "원"
     },
     {
       "CLASS_NAME": "주식",
       "KEYSTAT_NAME": "코스피지수",
-      "DATA_VALUE": "5260.88",
-      "CYCLE": "20261209",
+      "DATA_VALUE": "5351.09",
+      "CYCLE": "20261210",
       "UNIT_NAME": "1980.01.04=100 "
     },
     {
       "CLASS_NAME": "주식",
       "KEYSTAT_NAME": "코스닥지수",
-      "DATA_VALUE": "724.63",
-      "CYCLE": "20261209",
+      "DATA_VALUE": "733.78",
+      "CYCLE": "20261210",
       "UNIT_NAME": "1996.07.01=1000"
     },
     {
@@ -258,7 +258,7 @@
     {
       "CLASS_NAME": "채권",
       "KEYSTAT_NAME": "채권거래대금",
-      "DATA_VALUE": "28.5",
+      "DATA_VALUE": "34.7",
       "CYCLE": "202612",
       "UNIT_NAME": "조원"
     },
@@ -594,14 +594,14 @@
     {
       "CLASS_NAME": "인구",
       "KEYSTAT_NAME": "추계인구",
-      "DATA_VALUE": "51609.1",
+      "DATA_VALUE": "51846.1",
       "CYCLE": "2026",
       "UNIT_NAME": "천명"
     },
     {
       "CLASS_NAME": "인구",
       "KEYSTAT_NAME": "고령인구비율",
-      "DATA_VALUE": "21.6",
+      "DATA_VALUE": "21.5",
       "CYCLE": "2026",
       "UNIT_NAME": "%"
     },
@@ -775,13 +775,6 @@
     }
   ],
   "rate_history": [
-    {
-      "period": "20251209",
-      "value": 2.5,
-      "unit": "연%",
-      "item": "한국은행 기준금리",
-      "source": "한국은행 ECOS"
-    },
     {
       "period": "20251210",
       "value": 2.5,
@@ -3329,6 +3322,13 @@
       "unit": "연%",
       "item": "한국은행 기준금리",
       "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261209",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
     }
   ],
   "cpi_history": [
@@ -3586,48 +3586,6 @@
     }
   ],
   "fx_history": [
-    {
-      "date": "2026-10-27",
-      "currency": "AUD",
-      "value": 927.34,
-      "unit": "원",
-      "source": "한국수출입은행 매매기준율"
-    },
-    {
-      "date": "2026-10-27",
-      "currency": "CNH",
-      "value": 198.43,
-      "unit": "원",
-      "source": "한국수출입은행 매매기준율"
-    },
-    {
-      "date": "2026-10-27",
-      "currency": "EUR",
-      "value": 1477.87,
-      "unit": "원",
-      "source": "한국수출입은행 매매기준율"
-    },
-    {
-      "date": "2026-10-27",
-      "currency": "GBP",
-      "value": 1764.55,
-      "unit": "원",
-      "source": "한국수출입은행 매매기준율"
-    },
-    {
-      "date": "2026-10-27",
-      "currency": "JPY(100)",
-      "value": 839.83,
-      "unit": "원",
-      "source": "한국수출입은행 매매기준율"
-    },
-    {
-      "date": "2026-10-27",
-      "currency": "USD",
-      "value": 1322.6,
-      "unit": "원",
-      "source": "한국수출입은행 매매기준율"
-    },
     {
       "date": "2026-10-28",
       "currency": "AUD",
@@ -4971,141 +4929,183 @@
       "value": 1320.0,
       "unit": "원",
       "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "AUD",
+      "value": 858.0,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "CNH",
+      "value": 197.73,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "EUR",
+      "value": 1420.29,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "GBP",
+      "value": 1703.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "JPY(100)",
+      "value": 816.53,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "USD",
+      "value": 1319.6,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
     }
   ],
   "fx": [
     {
       "currency": "USD",
-      "latest": 1320.0,
-      "as_of": "2026-12-10",
-      "previous_as_of": "2026-12-09",
-      "change": 3.2,
-      "change_percent": 0.243,
+      "latest": 1319.6,
+      "as_of": "2026-12-11",
+      "previous_as_of": "2026-12-10",
+      "change": -0.4,
+      "change_percent": -0.0303,
       "window": {
-        "start": "2026-10-27",
-        "end": "2026-12-10",
+        "start": "2026-10-28",
+        "end": "2026-12-11",
         "observations": 33,
-        "first": 1322.6,
-        "latest": 1320.0,
-        "change": -2.6,
+        "first": 1324.3,
+        "latest": 1319.6,
+        "change": -4.7,
         "minimum": 1315.2,
         "maximum": 1357.9,
-        "mean": 1334.727273,
+        "mean": 1334.636364,
         "unit": "원"
       }
     },
     {
       "currency": "EUR",
-      "latest": 1437.48,
-      "as_of": "2026-12-10",
-      "previous_as_of": "2026-12-09",
-      "change": 7.11,
-      "change_percent": 0.4971,
+      "latest": 1420.29,
+      "as_of": "2026-12-11",
+      "previous_as_of": "2026-12-10",
+      "change": -17.19,
+      "change_percent": -1.1958,
       "window": {
-        "start": "2026-10-27",
-        "end": "2026-12-10",
+        "start": "2026-10-28",
+        "end": "2026-12-11",
         "observations": 33,
-        "first": 1477.87,
-        "latest": 1437.48,
-        "change": -40.39,
-        "minimum": 1425.78,
+        "first": 1473.81,
+        "latest": 1420.29,
+        "change": -53.52,
+        "minimum": 1420.29,
         "maximum": 1521.43,
-        "mean": 1471.768788,
+        "mean": 1470.023939,
         "unit": "원"
       }
     },
     {
       "currency": "JPY(100)",
-      "latest": 819.44,
-      "as_of": "2026-12-10",
-      "previous_as_of": "2026-12-09",
-      "change": 0.31,
-      "change_percent": 0.0378,
+      "latest": 816.53,
+      "as_of": "2026-12-11",
+      "previous_as_of": "2026-12-10",
+      "change": -2.91,
+      "change_percent": -0.3551,
       "window": {
-        "start": "2026-10-27",
-        "end": "2026-12-10",
+        "start": "2026-10-28",
+        "end": "2026-12-11",
         "observations": 33,
-        "first": 839.83,
-        "latest": 819.44,
-        "change": -20.39,
-        "minimum": 819.13,
+        "first": 838.3,
+        "latest": 816.53,
+        "change": -21.77,
+        "minimum": 816.53,
         "maximum": 858.42,
-        "mean": 838.47303,
+        "mean": 837.76697,
         "unit": "원"
       }
     },
     {
       "currency": "CNH",
-      "latest": 197.62,
-      "as_of": "2026-12-10",
-      "previous_as_of": "2026-12-09",
-      "change": 0.12,
-      "change_percent": 0.0608,
+      "latest": 197.73,
+      "as_of": "2026-12-11",
+      "previous_as_of": "2026-12-10",
+      "change": 0.11,
+      "change_percent": 0.0557,
       "window": {
-        "start": "2026-10-27",
-        "end": "2026-12-10",
+        "start": "2026-10-28",
+        "end": "2026-12-11",
         "observations": 33,
-        "first": 198.43,
-        "latest": 197.62,
-        "change": -0.81,
+        "first": 198.69,
+        "latest": 197.73,
+        "change": -0.96,
         "minimum": 197.2,
         "maximum": 203.67,
-        "mean": 200.239697,
+        "mean": 200.218485,
         "unit": "원"
       }
     },
     {
       "currency": "GBP",
-      "latest": 1722.27,
-      "as_of": "2026-12-10",
-      "previous_as_of": "2026-12-09",
-      "change": 8.78,
-      "change_percent": 0.5124,
+      "latest": 1703.8,
+      "as_of": "2026-12-11",
+      "previous_as_of": "2026-12-10",
+      "change": -18.47,
+      "change_percent": -1.0724,
       "window": {
-        "start": "2026-10-27",
-        "end": "2026-12-10",
+        "start": "2026-10-28",
+        "end": "2026-12-11",
         "observations": 33,
-        "first": 1764.55,
-        "latest": 1722.27,
-        "change": -42.28,
-        "minimum": 1709.43,
+        "first": 1762.11,
+        "latest": 1703.8,
+        "change": -58.31,
+        "minimum": 1703.8,
         "maximum": 1822.26,
-        "mean": 1762.103636,
+        "mean": 1760.262727,
         "unit": "원"
       }
     },
     {
       "currency": "AUD",
-      "latest": 870.87,
-      "as_of": "2026-12-10",
-      "previous_as_of": "2026-12-09",
-      "change": 5.21,
-      "change_percent": 0.6019,
+      "latest": 858.0,
+      "as_of": "2026-12-11",
+      "previous_as_of": "2026-12-10",
+      "change": -12.87,
+      "change_percent": -1.4778,
       "window": {
-        "start": "2026-10-27",
-        "end": "2026-12-10",
+        "start": "2026-10-28",
+        "end": "2026-12-11",
         "observations": 33,
-        "first": 927.34,
-        "latest": 870.87,
-        "change": -56.47,
-        "minimum": 865.66,
+        "first": 930.59,
+        "latest": 858.0,
+        "change": -72.59,
+        "minimum": 858.0,
         "maximum": 942.09,
-        "mean": 904.434848,
+        "mean": 902.333636,
         "unit": "원"
       }
     }
   ],
   "diagnostics": [],
   "rate_analysis": {
-    "start": "20251209",
-    "end": "20261208",
+    "start": "20251210",
+    "end": "20261209",
     "observations": 365,
     "first": 2.5,
     "latest": 3.25,
     "change": 0.75,
     "minimum": 2.5,
     "maximum": 3.25,
-    "mean": 2.680137,
+    "mean": 2.682192,
     "unit": "연%"
   },
   "cpi_analysis": {
