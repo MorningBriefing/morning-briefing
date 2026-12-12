@@ -1,0 +1,5083 @@
+{
+  "schema_version": 1,
+  "kind": "official-sources-only",
+  "collected_at": "2026-12-12T20:40:43.245730+09:00",
+  "date": "2026-12-12",
+  "source_commit": "b980b78be7b5196e90e651d5ef93bbb5e05fc728",
+  "sources": {
+    "ECOS": {
+      "key_present": true,
+      "available": true,
+      "records": 100
+    },
+    "EXIM": {
+      "key_present": true,
+      "available": true,
+      "records": 192,
+      "requested_calendar_days": 45,
+      "failed_requests": 0
+    }
+  },
+  "macro": [
+    {
+      "id": "base_rate",
+      "label": "한국은행 기준금리",
+      "value": 3.25,
+      "unit": "%",
+      "as_of": "20261210",
+      "source": "한국은행 ECOS · 한국은행 기준금리",
+      "source_url": "https://ecos.bok.or.kr/",
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": "KeyStatisticList · 최신 공표치, 수집 시각 기준"
+    },
+    {
+      "id": "inflation",
+      "label": "소비자물가 상승률 · 전년동월비",
+      "value": 2.73,
+      "unit": "%",
+      "as_of": "202611",
+      "source": "한국은행 ECOS · 소비자물가지수 총지수",
+      "source_url": "https://ecos.bok.or.kr/",
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": "901Y009 / 0 · (202611 지수 120.4 ÷ 202511 지수 117.2 − 1) × 100"
+    },
+    {
+      "id": "gdp",
+      "label": "실질 GDP 성장률 · 계절조정 전기비",
+      "value": 1.1,
+      "unit": "%",
+      "as_of": "2026Q3",
+      "source": "한국은행 ECOS · 경제성장률(실질, 계절조정 전기대비)",
+      "source_url": "https://ecos.bok.or.kr/",
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": "KeyStatisticList · 최신 공표치, 수집 시각 기준"
+    },
+    {
+      "id": "unemployment",
+      "label": "실업률",
+      "value": 2.0,
+      "unit": "%",
+      "as_of": "202610",
+      "source": "한국은행 ECOS · 실업률",
+      "source_url": "https://ecos.bok.or.kr/",
+      "change": null,
+      "change_percent": null,
+      "previous_as_of": null,
+      "method": "KeyStatisticList · 최신 공표치, 수집 시각 기준"
+    }
+  ],
+  "ecos_catalog": [
+    {
+      "CLASS_NAME": "시장금리",
+      "KEYSTAT_NAME": "한국은행 기준금리",
+      "DATA_VALUE": "3.25",
+      "CYCLE": "20261210",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "시장금리",
+      "KEYSTAT_NAME": "콜금리(익일물)",
+      "DATA_VALUE": "3.299",
+      "CYCLE": "20261210",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "시장금리",
+      "KEYSTAT_NAME": "KORIBOR(3개월)",
+      "DATA_VALUE": "3.69",
+      "CYCLE": "20261211",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "시장금리",
+      "KEYSTAT_NAME": "CD수익률(91일)",
+      "DATA_VALUE": "3.42",
+      "CYCLE": "20261211",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "시장금리",
+      "KEYSTAT_NAME": "통안증권수익률(364일)",
+      "DATA_VALUE": "3.659",
+      "CYCLE": "20261211",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "시장금리",
+      "KEYSTAT_NAME": "국고채수익률(3년)",
+      "DATA_VALUE": "3.555",
+      "CYCLE": "20261211",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "시장금리",
+      "KEYSTAT_NAME": "국고채수익률(5년)",
+      "DATA_VALUE": "3.598",
+      "CYCLE": "20261211",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "시장금리",
+      "KEYSTAT_NAME": "회사채수익률(3년,AA-)",
+      "DATA_VALUE": "4.248",
+      "CYCLE": "20261211",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "여수신금리",
+      "KEYSTAT_NAME": "예금은행 수신금리",
+      "DATA_VALUE": "3.62",
+      "CYCLE": "202610",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "여수신금리",
+      "KEYSTAT_NAME": "예금은행 대출금리",
+      "DATA_VALUE": "4.64",
+      "CYCLE": "202610",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "예금/대출금",
+      "KEYSTAT_NAME": "예금은행총예금(말잔)",
+      "DATA_VALUE": "2287897.9",
+      "CYCLE": "202609",
+      "UNIT_NAME": "십억원"
+    },
+    {
+      "CLASS_NAME": "예금/대출금",
+      "KEYSTAT_NAME": "예금은행대출금(말잔)",
+      "DATA_VALUE": "2599783.5",
+      "CYCLE": "202609",
+      "UNIT_NAME": "십억원"
+    },
+    {
+      "CLASS_NAME": "예금/대출금",
+      "KEYSTAT_NAME": "가계신용",
+      "DATA_VALUE": "2030536.8",
+      "CYCLE": "2026Q3",
+      "UNIT_NAME": "십억원"
+    },
+    {
+      "CLASS_NAME": "예금/대출금",
+      "KEYSTAT_NAME": "가계대출연체율",
+      "DATA_VALUE": "0.41",
+      "CYCLE": "202609",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "통화량",
+      "KEYSTAT_NAME": "M1(협의통화, 평잔)",
+      "DATA_VALUE": "1358413.9",
+      "CYCLE": "202609",
+      "UNIT_NAME": "십억원"
+    },
+    {
+      "CLASS_NAME": "통화량",
+      "KEYSTAT_NAME": "M2(광의통화, 평잔)",
+      "DATA_VALUE": "4278834.3",
+      "CYCLE": "202609",
+      "UNIT_NAME": "십억원"
+    },
+    {
+      "CLASS_NAME": "통화량",
+      "KEYSTAT_NAME": "Lf(평잔)",
+      "DATA_VALUE": "6405514.6",
+      "CYCLE": "202609",
+      "UNIT_NAME": "십억원"
+    },
+    {
+      "CLASS_NAME": "통화량",
+      "KEYSTAT_NAME": "L(말잔)",
+      "DATA_VALUE": "8118967.3",
+      "CYCLE": "202609",
+      "UNIT_NAME": "십억원"
+    },
+    {
+      "CLASS_NAME": "환율",
+      "KEYSTAT_NAME": "원/달러 환율(종가)",
+      "DATA_VALUE": "1327.7",
+      "CYCLE": "20261211",
+      "UNIT_NAME": "원"
+    },
+    {
+      "CLASS_NAME": "환율",
+      "KEYSTAT_NAME": "원/엔(100엔) 환율(매매기준율)",
+      "DATA_VALUE": "816.53",
+      "CYCLE": "20261211",
+      "UNIT_NAME": "원"
+    },
+    {
+      "CLASS_NAME": "환율",
+      "KEYSTAT_NAME": "원/유로 환율(매매기준율)",
+      "DATA_VALUE": "1420.29",
+      "CYCLE": "20261211",
+      "UNIT_NAME": "원"
+    },
+    {
+      "CLASS_NAME": "환율",
+      "KEYSTAT_NAME": "원/위안 환율(종가)",
+      "DATA_VALUE": "198.75",
+      "CYCLE": "20261211",
+      "UNIT_NAME": "원"
+    },
+    {
+      "CLASS_NAME": "주식",
+      "KEYSTAT_NAME": "코스피지수",
+      "DATA_VALUE": "5064.32",
+      "CYCLE": "20261211",
+      "UNIT_NAME": "1980.01.04=100 "
+    },
+    {
+      "CLASS_NAME": "주식",
+      "KEYSTAT_NAME": "코스닥지수",
+      "DATA_VALUE": "707.88",
+      "CYCLE": "20261211",
+      "UNIT_NAME": "1996.07.01=1000"
+    },
+    {
+      "CLASS_NAME": "주식",
+      "KEYSTAT_NAME": "주식거래대금(KOSPI)",
+      "DATA_VALUE": "407.3",
+      "CYCLE": "202610",
+      "UNIT_NAME": "조원"
+    },
+    {
+      "CLASS_NAME": "주식",
+      "KEYSTAT_NAME": "투자자예탁금",
+      "DATA_VALUE": "87.7",
+      "CYCLE": "202611",
+      "UNIT_NAME": "조원"
+    },
+    {
+      "CLASS_NAME": "채권",
+      "KEYSTAT_NAME": "채권거래대금",
+      "DATA_VALUE": "39.2",
+      "CYCLE": "202612",
+      "UNIT_NAME": "조원"
+    },
+    {
+      "CLASS_NAME": "채권",
+      "KEYSTAT_NAME": "국고채발행액",
+      "DATA_VALUE": "17403",
+      "CYCLE": "202609",
+      "UNIT_NAME": "십억원"
+    },
+    {
+      "CLASS_NAME": "성장률",
+      "KEYSTAT_NAME": "경제성장률(실질, 계절조정 전기대비)",
+      "DATA_VALUE": "1.1",
+      "CYCLE": "2026Q3",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "성장률",
+      "KEYSTAT_NAME": "민간소비증감률(실질, 계절조정 전기대비)",
+      "DATA_VALUE": "-0.2",
+      "CYCLE": "2026Q3",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "성장률",
+      "KEYSTAT_NAME": "설비투자증감률(실질, 계절조정 전기대비)",
+      "DATA_VALUE": "4.6",
+      "CYCLE": "2026Q3",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "성장률",
+      "KEYSTAT_NAME": "건설투자증감률(실질, 계절조정 전기대비)",
+      "DATA_VALUE": "1.2",
+      "CYCLE": "2026Q3",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "성장률",
+      "KEYSTAT_NAME": "재화의 수출 증감률(실질, 계절조정 전기대비)",
+      "DATA_VALUE": "3.1",
+      "CYCLE": "2026Q3",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "소득",
+      "KEYSTAT_NAME": "GDP(명목, 계절조정)",
+      "DATA_VALUE": "867320.3",
+      "CYCLE": "2026Q3",
+      "UNIT_NAME": "십억원"
+    },
+    {
+      "CLASS_NAME": "소득",
+      "KEYSTAT_NAME": "1인당GNI",
+      "DATA_VALUE": "36963.4",
+      "CYCLE": "2025",
+      "UNIT_NAME": "달러"
+    },
+    {
+      "CLASS_NAME": "GDP대비 비율",
+      "KEYSTAT_NAME": "총저축률",
+      "DATA_VALUE": "47.4",
+      "CYCLE": "2026Q3",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "GDP대비 비율",
+      "KEYSTAT_NAME": "국내총투자율",
+      "DATA_VALUE": "24.1",
+      "CYCLE": "2026Q3",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "GDP대비 비율",
+      "KEYSTAT_NAME": "수출입의 대 GNI 비율",
+      "DATA_VALUE": "91.5",
+      "CYCLE": "2025",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "생산",
+      "KEYSTAT_NAME": "전산업생산지수",
+      "DATA_VALUE": "120.3",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "생산",
+      "KEYSTAT_NAME": "제조업생산지수",
+      "DATA_VALUE": "124",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "생산",
+      "KEYSTAT_NAME": "제조업출하지수",
+      "DATA_VALUE": "110.7",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "생산",
+      "KEYSTAT_NAME": "제조업재고지수",
+      "DATA_VALUE": "115.2",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "생산",
+      "KEYSTAT_NAME": "제조업가동률지수",
+      "DATA_VALUE": "105",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "생산",
+      "KEYSTAT_NAME": "서비스업생산지수",
+      "DATA_VALUE": "124.4",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "생산",
+      "KEYSTAT_NAME": "도소매업생산지수",
+      "DATA_VALUE": "105.8",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "소비",
+      "KEYSTAT_NAME": "소매판매액지수",
+      "DATA_VALUE": "100.4",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "소비",
+      "KEYSTAT_NAME": "개인신용카드사용액",
+      "DATA_VALUE": "78100543",
+      "CYCLE": "202609",
+      "UNIT_NAME": "백만원"
+    },
+    {
+      "CLASS_NAME": "소비",
+      "KEYSTAT_NAME": "자동차판매액지수",
+      "DATA_VALUE": "109",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "투자",
+      "KEYSTAT_NAME": "설비투자지수",
+      "DATA_VALUE": "136.3",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2015=100"
+    },
+    {
+      "CLASS_NAME": "투자",
+      "KEYSTAT_NAME": "설비용 기계류내수출하지수",
+      "DATA_VALUE": "113",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "투자",
+      "KEYSTAT_NAME": "국내기계수주액",
+      "DATA_VALUE": "3.2",
+      "CYCLE": "202610",
+      "UNIT_NAME": "조원"
+    },
+    {
+      "CLASS_NAME": "투자",
+      "KEYSTAT_NAME": "건설기성액",
+      "DATA_VALUE": "9.5",
+      "CYCLE": "202610",
+      "UNIT_NAME": "조원"
+    },
+    {
+      "CLASS_NAME": "투자",
+      "KEYSTAT_NAME": "건축허가면적",
+      "DATA_VALUE": "9977.45",
+      "CYCLE": "202610",
+      "UNIT_NAME": "천㎡ "
+    },
+    {
+      "CLASS_NAME": "투자",
+      "KEYSTAT_NAME": "건설수주액",
+      "DATA_VALUE": "17.4",
+      "CYCLE": "202610",
+      "UNIT_NAME": "조원"
+    },
+    {
+      "CLASS_NAME": "투자",
+      "KEYSTAT_NAME": "건축착공면적",
+      "DATA_VALUE": "8821.19",
+      "CYCLE": "202610",
+      "UNIT_NAME": "천㎡ "
+    },
+    {
+      "CLASS_NAME": "경기순환지표",
+      "KEYSTAT_NAME": "동행지수순환변동치",
+      "DATA_VALUE": "101.8",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "경기순환지표",
+      "KEYSTAT_NAME": "선행지수순환변동치",
+      "DATA_VALUE": "103.7",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "심리지표",
+      "KEYSTAT_NAME": "전산업 기업심리지수실적",
+      "DATA_VALUE": "103.5",
+      "CYCLE": "202611",
+      "UNIT_NAME": null
+    },
+    {
+      "CLASS_NAME": "심리지표",
+      "KEYSTAT_NAME": "소비자심리지수",
+      "DATA_VALUE": "103.1",
+      "CYCLE": "202611",
+      "UNIT_NAME": null
+    },
+    {
+      "CLASS_NAME": "심리지표",
+      "KEYSTAT_NAME": "경제심리지수",
+      "DATA_VALUE": "99.9",
+      "CYCLE": "202611",
+      "UNIT_NAME": null
+    },
+    {
+      "CLASS_NAME": "기업경영지표",
+      "KEYSTAT_NAME": "제조업매출액증감률",
+      "DATA_VALUE": "2.41",
+      "CYCLE": "2025",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "기업경영지표",
+      "KEYSTAT_NAME": "제조업매출액세전순이익률",
+      "DATA_VALUE": "6.92",
+      "CYCLE": "2025",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "기업경영지표",
+      "KEYSTAT_NAME": "제조업부채비율",
+      "DATA_VALUE": "74.4",
+      "CYCLE": "2025",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "가계",
+      "KEYSTAT_NAME": "가구당월평균소득",
+      "DATA_VALUE": "6969.4",
+      "CYCLE": "2024Q4",
+      "UNIT_NAME": "천원"
+    },
+    {
+      "CLASS_NAME": "가계",
+      "KEYSTAT_NAME": "평균소비성향",
+      "DATA_VALUE": "68.1",
+      "CYCLE": "2024Q4",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "소득분배지표",
+      "KEYSTAT_NAME": "지니계수",
+      "DATA_VALUE": "0.327",
+      "CYCLE": "2025",
+      "UNIT_NAME": null
+    },
+    {
+      "CLASS_NAME": "소득분배지표",
+      "KEYSTAT_NAME": "5분위배율",
+      "DATA_VALUE": "5.8",
+      "CYCLE": "2025",
+      "UNIT_NAME": null
+    },
+    {
+      "CLASS_NAME": "고용",
+      "KEYSTAT_NAME": "실업률",
+      "DATA_VALUE": "2",
+      "CYCLE": "202610",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "고용",
+      "KEYSTAT_NAME": "고용률",
+      "DATA_VALUE": "63.3",
+      "CYCLE": "202610",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "고용",
+      "KEYSTAT_NAME": "경제활동인구",
+      "DATA_VALUE": "29781",
+      "CYCLE": "202610",
+      "UNIT_NAME": "천명"
+    },
+    {
+      "CLASS_NAME": "고용",
+      "KEYSTAT_NAME": "취업자수",
+      "DATA_VALUE": "29179",
+      "CYCLE": "202610",
+      "UNIT_NAME": "천명"
+    },
+    {
+      "CLASS_NAME": "노동",
+      "KEYSTAT_NAME": "시간당명목임금지수",
+      "DATA_VALUE": "119.5",
+      "CYCLE": "2026Q2",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "노동",
+      "KEYSTAT_NAME": "노동생산성지수",
+      "DATA_VALUE": "113.7",
+      "CYCLE": "2026Q2",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "노동",
+      "KEYSTAT_NAME": "단위노동비용지수",
+      "DATA_VALUE": "105.1",
+      "CYCLE": "2026Q2",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "인구",
+      "KEYSTAT_NAME": "추계인구",
+      "DATA_VALUE": "51846.1",
+      "CYCLE": "2026",
+      "UNIT_NAME": "천명"
+    },
+    {
+      "CLASS_NAME": "인구",
+      "KEYSTAT_NAME": "고령인구비율",
+      "DATA_VALUE": "21.5",
+      "CYCLE": "2026",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "인구",
+      "KEYSTAT_NAME": "합계출산율",
+      "DATA_VALUE": "0.799",
+      "CYCLE": "2025",
+      "UNIT_NAME": "명"
+    },
+    {
+      "CLASS_NAME": "국제수지",
+      "KEYSTAT_NAME": "경상수지",
+      "DATA_VALUE": "50359",
+      "CYCLE": "202610",
+      "UNIT_NAME": "백만달러"
+    },
+    {
+      "CLASS_NAME": "국제수지",
+      "KEYSTAT_NAME": "직접투자(자산)",
+      "DATA_VALUE": "5947.5",
+      "CYCLE": "202610",
+      "UNIT_NAME": "백만달러"
+    },
+    {
+      "CLASS_NAME": "국제수지",
+      "KEYSTAT_NAME": "직접투자(부채)",
+      "DATA_VALUE": "4285.4",
+      "CYCLE": "202610",
+      "UNIT_NAME": "백만달러"
+    },
+    {
+      "CLASS_NAME": "국제수지",
+      "KEYSTAT_NAME": "증권투자(자산)",
+      "DATA_VALUE": "16895.1",
+      "CYCLE": "202610",
+      "UNIT_NAME": "백만달러"
+    },
+    {
+      "CLASS_NAME": "국제수지",
+      "KEYSTAT_NAME": "증권투자(부채)",
+      "DATA_VALUE": "-17396.9",
+      "CYCLE": "202610",
+      "UNIT_NAME": "백만달러"
+    },
+    {
+      "CLASS_NAME": "통관수출입",
+      "KEYSTAT_NAME": "수출금액지수",
+      "DATA_VALUE": "276.25",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "통관수출입",
+      "KEYSTAT_NAME": "수입금액지수",
+      "DATA_VALUE": "186.68",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "통관수출입",
+      "KEYSTAT_NAME": "순상품교역조건지수",
+      "DATA_VALUE": "117.12",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "통관수출입",
+      "KEYSTAT_NAME": "소득교역조건지수",
+      "DATA_VALUE": "198.45",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "대외채권/채무",
+      "KEYSTAT_NAME": "외환보유액",
+      "DATA_VALUE": "449255974",
+      "CYCLE": "202611",
+      "UNIT_NAME": "천달러"
+    },
+    {
+      "CLASS_NAME": "대외채권/채무",
+      "KEYSTAT_NAME": "대외채무",
+      "DATA_VALUE": "830572.7",
+      "CYCLE": "2026Q3",
+      "UNIT_NAME": "백만달러"
+    },
+    {
+      "CLASS_NAME": "대외채권/채무",
+      "KEYSTAT_NAME": "대외채권",
+      "DATA_VALUE": "1247343.7",
+      "CYCLE": "2026Q3",
+      "UNIT_NAME": "백만달러"
+    },
+    {
+      "CLASS_NAME": "소비자/생산자 물가",
+      "KEYSTAT_NAME": "소비자물가지수",
+      "DATA_VALUE": "120.4",
+      "CYCLE": "202611",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "소비자/생산자 물가",
+      "KEYSTAT_NAME": "농산물 및 석유류제외 소비자물가지수",
+      "DATA_VALUE": "119.12",
+      "CYCLE": "202611",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "소비자/생산자 물가",
+      "KEYSTAT_NAME": "생활물가지수",
+      "DATA_VALUE": "123.12",
+      "CYCLE": "202611",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "소비자/생산자 물가",
+      "KEYSTAT_NAME": "생산자물가지수",
+      "DATA_VALUE": "129.66",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "수출입 물가",
+      "KEYSTAT_NAME": "수출물가지수",
+      "DATA_VALUE": "184.15",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "수출입 물가",
+      "KEYSTAT_NAME": "수입물가지수",
+      "DATA_VALUE": "156.86",
+      "CYCLE": "202610",
+      "UNIT_NAME": "2020=100"
+    },
+    {
+      "CLASS_NAME": "부동산 가격",
+      "KEYSTAT_NAME": "주택매매가격지수",
+      "DATA_VALUE": "101.4",
+      "CYCLE": "202601",
+      "UNIT_NAME": "2025.03=100"
+    },
+    {
+      "CLASS_NAME": "부동산 가격",
+      "KEYSTAT_NAME": "주택전세가격지수",
+      "DATA_VALUE": "101.2",
+      "CYCLE": "202601",
+      "UNIT_NAME": "2025.03=100"
+    },
+    {
+      "CLASS_NAME": "부동산 가격",
+      "KEYSTAT_NAME": "지가변동률(전기대비)",
+      "DATA_VALUE": "0.22",
+      "CYCLE": "202610",
+      "UNIT_NAME": "%"
+    },
+    {
+      "CLASS_NAME": "국제원자재가격",
+      "KEYSTAT_NAME": "Dubai유(현물)",
+      "DATA_VALUE": "111.18",
+      "CYCLE": "202610",
+      "UNIT_NAME": "달러/배럴"
+    },
+    {
+      "CLASS_NAME": "국제원자재가격",
+      "KEYSTAT_NAME": "금",
+      "DATA_VALUE": "4102.37",
+      "CYCLE": "202610",
+      "UNIT_NAME": "달러/트로이온스"
+    }
+  ],
+  "rate_history": [
+    {
+      "period": "20251211",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251212",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251213",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251214",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251215",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251216",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251217",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251218",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251219",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251220",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251221",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251222",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251223",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251224",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251225",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251226",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251227",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251228",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251229",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251230",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20251231",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260101",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260102",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260103",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260104",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260105",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260106",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260107",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260108",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260109",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260110",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260111",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260112",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260113",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260114",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260115",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260116",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260117",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260118",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260119",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260120",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260121",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260122",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260123",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260124",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260125",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260126",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260127",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260128",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260129",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260130",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260131",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260201",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260202",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260203",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260204",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260205",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260206",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260207",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260208",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260209",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260210",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260211",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260212",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260213",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260214",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260215",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260216",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260217",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260218",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260219",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260220",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260221",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260222",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260223",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260224",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260225",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260226",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260227",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260228",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260301",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260302",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260303",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260304",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260305",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260306",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260307",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260308",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260309",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260310",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260311",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260312",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260313",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260314",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260315",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260316",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260317",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260318",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260319",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260320",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260321",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260322",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260323",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260324",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260325",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260326",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260327",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260328",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260329",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260330",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260331",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260401",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260402",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260403",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260404",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260405",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260406",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260407",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260408",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260409",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260410",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260411",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260412",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260413",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260414",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260415",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260416",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260417",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260418",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260419",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260420",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260421",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260422",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260423",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260424",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260425",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260426",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260427",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260428",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260429",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260430",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260501",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260502",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260503",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260504",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260505",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260506",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260507",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260508",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260509",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260510",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260511",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260512",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260513",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260514",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260515",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260516",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260517",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260518",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260519",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260520",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260521",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260522",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260523",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260524",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260525",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260526",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260527",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260528",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260529",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260530",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260531",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260601",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260602",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260603",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260604",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260605",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260606",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260607",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260608",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260609",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260610",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260611",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260612",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260613",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260614",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260615",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260616",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260617",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260618",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260619",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260620",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260621",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260622",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260623",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260624",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260625",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260626",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260627",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260628",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260629",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260630",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260701",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260702",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260703",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260704",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260705",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260706",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260707",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260708",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260709",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260710",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260711",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260712",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260713",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260714",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260715",
+      "value": 2.5,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260716",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260717",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260718",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260719",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260720",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260721",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260722",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260723",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260724",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260725",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260726",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260727",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260728",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260729",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260730",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260731",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260801",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260802",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260803",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260804",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260805",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260806",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260807",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260808",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260809",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260810",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260811",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260812",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260813",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260814",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260815",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260816",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260817",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260818",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260819",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260820",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260821",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260822",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260823",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260824",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260825",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260826",
+      "value": 2.75,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260827",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260828",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260829",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260830",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260831",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260901",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260902",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260903",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260904",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260905",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260906",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260907",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260908",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260909",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260910",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260911",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260912",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260913",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260914",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260915",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260916",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260917",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260918",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260919",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260920",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260921",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260922",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260923",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260924",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260925",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260926",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260927",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260928",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260929",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20260930",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261001",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261002",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261003",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261004",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261005",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261006",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261007",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261008",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261009",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261010",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261011",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261012",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261013",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261014",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261015",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261016",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261017",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261018",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261019",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261020",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261021",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261022",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261023",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261024",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261025",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261026",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261027",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261028",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261029",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261030",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261031",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261101",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261102",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261103",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261104",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261105",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261106",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261107",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261108",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261109",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261110",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261111",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261112",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261113",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261114",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261115",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261116",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261117",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261118",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261119",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261120",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261121",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261122",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261123",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261124",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261125",
+      "value": 3.0,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261126",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261127",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261128",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261129",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261130",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261201",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261202",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261203",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261204",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261205",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261206",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261207",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261208",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261209",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261210",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    }
+  ],
+  "cpi_history": [
+    {
+      "period": "202312",
+      "value": 112.73,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202401",
+      "value": 113.17,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202402",
+      "value": 113.78,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202403",
+      "value": 113.95,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202404",
+      "value": 114.01,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202405",
+      "value": 114.1,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202406",
+      "value": 113.84,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202407",
+      "value": 114.13,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202408",
+      "value": 114.54,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202409",
+      "value": 114.65,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202410",
+      "value": 114.69,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202411",
+      "value": 114.4,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202412",
+      "value": 114.91,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202501",
+      "value": 115.71,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202502",
+      "value": 116.08,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202503",
+      "value": 116.29,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202504",
+      "value": 116.38,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202505",
+      "value": 116.27,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202506",
+      "value": 116.31,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202507",
+      "value": 116.52,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202508",
+      "value": 116.45,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202509",
+      "value": 117.06,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202510",
+      "value": 117.42,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202511",
+      "value": 117.2,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202512",
+      "value": 117.57,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202601",
+      "value": 118.03,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202602",
+      "value": 118.4,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202603",
+      "value": 118.8,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202604",
+      "value": 119.37,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202605",
+      "value": 119.92,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202606",
+      "value": 119.99,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202607",
+      "value": 119.77,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202608",
+      "value": 120.05,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202609",
+      "value": 120.43,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202610",
+      "value": 120.73,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "202611",
+      "value": 120.4,
+      "unit": "2020=100",
+      "item": "총지수",
+      "source": "한국은행 ECOS"
+    }
+  ],
+  "fx_history": [
+    {
+      "date": "2026-10-29",
+      "currency": "AUD",
+      "value": 942.09,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-10-29",
+      "currency": "CNH",
+      "value": 200.21,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-10-29",
+      "currency": "EUR",
+      "value": 1490.51,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-10-29",
+      "currency": "GBP",
+      "value": 1780.55,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-10-29",
+      "currency": "JPY(100)",
+      "value": 846.89,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-10-29",
+      "currency": "USD",
+      "value": 1336.3,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-10-30",
+      "currency": "AUD",
+      "value": 937.45,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-10-30",
+      "currency": "CNH",
+      "value": 200.39,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-10-30",
+      "currency": "EUR",
+      "value": 1494.0,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-10-30",
+      "currency": "GBP",
+      "value": 1787.23,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-10-30",
+      "currency": "JPY(100)",
+      "value": 846.41,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-10-30",
+      "currency": "USD",
+      "value": 1335.3,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-02",
+      "currency": "AUD",
+      "value": 939.98,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-02",
+      "currency": "CNH",
+      "value": 200.93,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-02",
+      "currency": "EUR",
+      "value": 1492.72,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-02",
+      "currency": "GBP",
+      "value": 1790.64,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-02",
+      "currency": "JPY(100)",
+      "value": 848.21,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-02",
+      "currency": "USD",
+      "value": 1337.2,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-03",
+      "currency": "AUD",
+      "value": 938.16,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-03",
+      "currency": "CNH",
+      "value": 202.09,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-03",
+      "currency": "EUR",
+      "value": 1499.91,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-03",
+      "currency": "GBP",
+      "value": 1797.41,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-03",
+      "currency": "JPY(100)",
+      "value": 849.03,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-03",
+      "currency": "USD",
+      "value": 1341.0,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-04",
+      "currency": "AUD",
+      "value": 933.94,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-04",
+      "currency": "CNH",
+      "value": 201.41,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-04",
+      "currency": "EUR",
+      "value": 1500.53,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-04",
+      "currency": "GBP",
+      "value": 1798.55,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-04",
+      "currency": "JPY(100)",
+      "value": 845.17,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-04",
+      "currency": "USD",
+      "value": 1341.2,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-05",
+      "currency": "AUD",
+      "value": 939.03,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-05",
+      "currency": "CNH",
+      "value": 200.52,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-05",
+      "currency": "EUR",
+      "value": 1506.14,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-05",
+      "currency": "GBP",
+      "value": 1806.39,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-05",
+      "currency": "JPY(100)",
+      "value": 846.35,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-05",
+      "currency": "USD",
+      "value": 1340.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-06",
+      "currency": "AUD",
+      "value": 929.74,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-06",
+      "currency": "CNH",
+      "value": 201.34,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-06",
+      "currency": "EUR",
+      "value": 1505.86,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-06",
+      "currency": "GBP",
+      "value": 1805.46,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-06",
+      "currency": "JPY(100)",
+      "value": 852.31,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-06",
+      "currency": "USD",
+      "value": 1342.0,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-09",
+      "currency": "AUD",
+      "value": 932.95,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-09",
+      "currency": "CNH",
+      "value": 203.43,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-09",
+      "currency": "EUR",
+      "value": 1513.65,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-09",
+      "currency": "GBP",
+      "value": 1814.09,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-09",
+      "currency": "JPY(100)",
+      "value": 856.72,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-09",
+      "currency": "USD",
+      "value": 1357.9,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-10",
+      "currency": "AUD",
+      "value": 938.42,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-10",
+      "currency": "CNH",
+      "value": 203.67,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-10",
+      "currency": "EUR",
+      "value": 1521.43,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-10",
+      "currency": "GBP",
+      "value": 1822.26,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-10",
+      "currency": "JPY(100)",
+      "value": 858.42,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-10",
+      "currency": "USD",
+      "value": 1355.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-11",
+      "currency": "AUD",
+      "value": 922.31,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-11",
+      "currency": "CNH",
+      "value": 201.74,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-11",
+      "currency": "EUR",
+      "value": 1500.47,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-11",
+      "currency": "GBP",
+      "value": 1792.97,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-11",
+      "currency": "JPY(100)",
+      "value": 846.44,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-11",
+      "currency": "USD",
+      "value": 1343.3,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-12",
+      "currency": "AUD",
+      "value": 914.9,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-12",
+      "currency": "CNH",
+      "value": 200.37,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-12",
+      "currency": "EUR",
+      "value": 1483.47,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-12",
+      "currency": "GBP",
+      "value": 1775.2,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-12",
+      "currency": "JPY(100)",
+      "value": 837.45,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-12",
+      "currency": "USD",
+      "value": 1336.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-13",
+      "currency": "AUD",
+      "value": 907.1,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-13",
+      "currency": "CNH",
+      "value": 199.98,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-13",
+      "currency": "EUR",
+      "value": 1472.97,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-13",
+      "currency": "GBP",
+      "value": 1763.5,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-13",
+      "currency": "JPY(100)",
+      "value": 833.45,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-13",
+      "currency": "USD",
+      "value": 1332.4,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-16",
+      "currency": "AUD",
+      "value": 903.98,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-16",
+      "currency": "CNH",
+      "value": 199.78,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-16",
+      "currency": "EUR",
+      "value": 1470.14,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-16",
+      "currency": "GBP",
+      "value": 1762.42,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-16",
+      "currency": "JPY(100)",
+      "value": 834.37,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-16",
+      "currency": "USD",
+      "value": 1333.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-17",
+      "currency": "AUD",
+      "value": 899.19,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-17",
+      "currency": "CNH",
+      "value": 200.12,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-17",
+      "currency": "EUR",
+      "value": 1468.63,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-17",
+      "currency": "GBP",
+      "value": 1760.4,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-17",
+      "currency": "JPY(100)",
+      "value": 837.17,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-17",
+      "currency": "USD",
+      "value": 1335.0,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-18",
+      "currency": "AUD",
+      "value": 902.35,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-18",
+      "currency": "CNH",
+      "value": 200.79,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-18",
+      "currency": "EUR",
+      "value": 1471.94,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-18",
+      "currency": "GBP",
+      "value": 1767.95,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-18",
+      "currency": "JPY(100)",
+      "value": 839.45,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-18",
+      "currency": "USD",
+      "value": 1338.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-19",
+      "currency": "AUD",
+      "value": 893.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-19",
+      "currency": "CNH",
+      "value": 199.59,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-19",
+      "currency": "EUR",
+      "value": 1460.68,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-19",
+      "currency": "GBP",
+      "value": 1750.2,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-19",
+      "currency": "JPY(100)",
+      "value": 835.23,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-19",
+      "currency": "USD",
+      "value": 1331.1,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-20",
+      "currency": "AUD",
+      "value": 885.12,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-20",
+      "currency": "CNH",
+      "value": 199.65,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-20",
+      "currency": "EUR",
+      "value": 1459.62,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-20",
+      "currency": "GBP",
+      "value": 1741.55,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-20",
+      "currency": "JPY(100)",
+      "value": 833.73,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-20",
+      "currency": "USD",
+      "value": 1330.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-23",
+      "currency": "AUD",
+      "value": 886.56,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-23",
+      "currency": "CNH",
+      "value": 200.62,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-23",
+      "currency": "EUR",
+      "value": 1467.69,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-23",
+      "currency": "GBP",
+      "value": 1750.73,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-23",
+      "currency": "JPY(100)",
+      "value": 842.95,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-23",
+      "currency": "USD",
+      "value": 1337.3,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-24",
+      "currency": "AUD",
+      "value": 892.66,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-24",
+      "currency": "CNH",
+      "value": 201.76,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-24",
+      "currency": "EUR",
+      "value": 1468.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-24",
+      "currency": "GBP",
+      "value": 1755.16,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-24",
+      "currency": "JPY(100)",
+      "value": 846.76,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-24",
+      "currency": "USD",
+      "value": 1346.6,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-25",
+      "currency": "AUD",
+      "value": 891.75,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-25",
+      "currency": "CNH",
+      "value": 201.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-25",
+      "currency": "EUR",
+      "value": 1472.72,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-25",
+      "currency": "GBP",
+      "value": 1761.46,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-25",
+      "currency": "JPY(100)",
+      "value": 843.41,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-25",
+      "currency": "USD",
+      "value": 1343.6,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-26",
+      "currency": "AUD",
+      "value": 890.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-26",
+      "currency": "CNH",
+      "value": 201.57,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-26",
+      "currency": "EUR",
+      "value": 1475.06,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-26",
+      "currency": "GBP",
+      "value": 1762.79,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-26",
+      "currency": "JPY(100)",
+      "value": 844.37,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-26",
+      "currency": "USD",
+      "value": 1343.9,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-27",
+      "currency": "AUD",
+      "value": 890.55,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-27",
+      "currency": "CNH",
+      "value": 201.43,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-27",
+      "currency": "EUR",
+      "value": 1472.94,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-27",
+      "currency": "GBP",
+      "value": 1759.68,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-27",
+      "currency": "JPY(100)",
+      "value": 842.95,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-27",
+      "currency": "USD",
+      "value": 1342.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-30",
+      "currency": "AUD",
+      "value": 891.16,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-30",
+      "currency": "CNH",
+      "value": 201.24,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-30",
+      "currency": "EUR",
+      "value": 1466.9,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-30",
+      "currency": "GBP",
+      "value": 1756.71,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-30",
+      "currency": "JPY(100)",
+      "value": 840.92,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-30",
+      "currency": "USD",
+      "value": 1341.1,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-01",
+      "currency": "AUD",
+      "value": 882.18,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-01",
+      "currency": "CNH",
+      "value": 199.92,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-01",
+      "currency": "EUR",
+      "value": 1451.87,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-01",
+      "currency": "GBP",
+      "value": 1739.61,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-01",
+      "currency": "JPY(100)",
+      "value": 835.39,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-01",
+      "currency": "USD",
+      "value": 1333.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-02",
+      "currency": "AUD",
+      "value": 877.48,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-02",
+      "currency": "CNH",
+      "value": 199.28,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-02",
+      "currency": "EUR",
+      "value": 1438.69,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-02",
+      "currency": "GBP",
+      "value": 1724.43,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-02",
+      "currency": "JPY(100)",
+      "value": 823.82,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-02",
+      "currency": "USD",
+      "value": 1324.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-03",
+      "currency": "AUD",
+      "value": 880.73,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-03",
+      "currency": "CNH",
+      "value": 199.06,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-03",
+      "currency": "EUR",
+      "value": 1437.23,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-03",
+      "currency": "GBP",
+      "value": 1725.72,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-03",
+      "currency": "JPY(100)",
+      "value": 824.84,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-03",
+      "currency": "USD",
+      "value": 1326.1,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-04",
+      "currency": "AUD",
+      "value": 874.96,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-04",
+      "currency": "CNH",
+      "value": 198.33,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-04",
+      "currency": "EUR",
+      "value": 1428.93,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-04",
+      "currency": "GBP",
+      "value": 1713.67,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-04",
+      "currency": "JPY(100)",
+      "value": 820.9,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-04",
+      "currency": "USD",
+      "value": 1321.0,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-07",
+      "currency": "AUD",
+      "value": 866.85,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-07",
+      "currency": "CNH",
+      "value": 197.55,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-07",
+      "currency": "EUR",
+      "value": 1425.78,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-07",
+      "currency": "GBP",
+      "value": 1710.84,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-07",
+      "currency": "JPY(100)",
+      "value": 819.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-07",
+      "currency": "USD",
+      "value": 1317.3,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-08",
+      "currency": "AUD",
+      "value": 865.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-08",
+      "currency": "CNH",
+      "value": 197.2,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-08",
+      "currency": "EUR",
+      "value": 1429.56,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-08",
+      "currency": "GBP",
+      "value": 1709.43,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-08",
+      "currency": "JPY(100)",
+      "value": 820.1,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-08",
+      "currency": "USD",
+      "value": 1315.2,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-09",
+      "currency": "AUD",
+      "value": 865.66,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-09",
+      "currency": "CNH",
+      "value": 197.5,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-09",
+      "currency": "EUR",
+      "value": 1430.37,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-09",
+      "currency": "GBP",
+      "value": 1713.49,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-09",
+      "currency": "JPY(100)",
+      "value": 819.13,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-09",
+      "currency": "USD",
+      "value": 1316.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-10",
+      "currency": "AUD",
+      "value": 870.87,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-10",
+      "currency": "CNH",
+      "value": 197.62,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-10",
+      "currency": "EUR",
+      "value": 1437.48,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-10",
+      "currency": "GBP",
+      "value": 1722.27,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-10",
+      "currency": "JPY(100)",
+      "value": 819.44,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-10",
+      "currency": "USD",
+      "value": 1320.0,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "AUD",
+      "value": 858.0,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "CNH",
+      "value": 197.73,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "EUR",
+      "value": 1420.29,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "GBP",
+      "value": 1703.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "JPY(100)",
+      "value": 816.53,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "USD",
+      "value": 1319.6,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    }
+  ],
+  "fx": [
+    {
+      "currency": "USD",
+      "latest": 1319.6,
+      "as_of": "2026-12-11",
+      "previous_as_of": "2026-12-10",
+      "change": -0.4,
+      "change_percent": -0.0303,
+      "window": {
+        "start": "2026-10-29",
+        "end": "2026-12-11",
+        "observations": 32,
+        "first": 1336.3,
+        "latest": 1319.6,
+        "change": -16.7,
+        "minimum": 1315.2,
+        "maximum": 1357.9,
+        "mean": 1334.959375,
+        "unit": "원"
+      }
+    },
+    {
+      "currency": "EUR",
+      "latest": 1420.29,
+      "as_of": "2026-12-11",
+      "previous_as_of": "2026-12-10",
+      "change": -17.19,
+      "change_percent": -1.1958,
+      "window": {
+        "start": "2026-10-29",
+        "end": "2026-12-11",
+        "observations": 32,
+        "first": 1490.51,
+        "latest": 1420.29,
+        "change": -70.22,
+        "minimum": 1420.29,
+        "maximum": 1521.43,
+        "mean": 1469.905625,
+        "unit": "원"
+      }
+    },
+    {
+      "currency": "JPY(100)",
+      "latest": 816.53,
+      "as_of": "2026-12-11",
+      "previous_as_of": "2026-12-10",
+      "change": -2.91,
+      "change_percent": -0.3551,
+      "window": {
+        "start": "2026-10-29",
+        "end": "2026-12-11",
+        "observations": 32,
+        "first": 846.89,
+        "latest": 816.53,
+        "change": -30.36,
+        "minimum": 816.53,
+        "maximum": 858.42,
+        "mean": 837.750313,
+        "unit": "원"
+      }
+    },
+    {
+      "currency": "CNH",
+      "latest": 197.73,
+      "as_of": "2026-12-11",
+      "previous_as_of": "2026-12-10",
+      "change": 0.11,
+      "change_percent": 0.0557,
+      "window": {
+        "start": "2026-10-29",
+        "end": "2026-12-11",
+        "observations": 32,
+        "first": 200.21,
+        "latest": 197.73,
+        "change": -2.48,
+        "minimum": 197.2,
+        "maximum": 203.67,
+        "mean": 200.26625,
+        "unit": "원"
+      }
+    },
+    {
+      "currency": "GBP",
+      "latest": 1703.8,
+      "as_of": "2026-12-11",
+      "previous_as_of": "2026-12-10",
+      "change": -18.47,
+      "change_percent": -1.0724,
+      "window": {
+        "start": "2026-10-29",
+        "end": "2026-12-11",
+        "observations": 32,
+        "first": 1780.55,
+        "latest": 1703.8,
+        "change": -76.75,
+        "minimum": 1703.8,
+        "maximum": 1822.26,
+        "mean": 1760.205,
+        "unit": "원"
+      }
+    },
+    {
+      "currency": "AUD",
+      "latest": 858.0,
+      "as_of": "2026-12-11",
+      "previous_as_of": "2026-12-10",
+      "change": -12.87,
+      "change_percent": -1.4778,
+      "window": {
+        "start": "2026-10-29",
+        "end": "2026-12-11",
+        "observations": 32,
+        "first": 942.09,
+        "latest": 858.0,
+        "change": -84.09,
+        "minimum": 858.0,
+        "maximum": 942.09,
+        "mean": 901.450625,
+        "unit": "원"
+      }
+    }
+  ],
+  "diagnostics": [],
+  "rate_analysis": {
+    "start": "20251211",
+    "end": "20261210",
+    "observations": 365,
+    "first": 2.5,
+    "latest": 3.25,
+    "change": 0.75,
+    "minimum": 2.5,
+    "maximum": 3.25,
+    "mean": 2.684247,
+    "unit": "연%"
+  },
+  "cpi_analysis": {
+    "start": "202312",
+    "end": "202611",
+    "observations": 36,
+    "first": 112.73,
+    "latest": 120.4,
+    "change": 7.67,
+    "minimum": 112.73,
+    "maximum": 120.73,
+    "mean": 116.6125,
+    "unit": "2020=100"
+  },
+  "usable": true,
+  "both_sources_available": true
+}
