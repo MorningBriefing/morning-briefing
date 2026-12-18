@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "kind": "official-sources-only",
-  "collected_at": "2026-12-17T11:00:15.745759+09:00",
-  "date": "2026-12-17",
-  "source_commit": "13a86a4b19381538f5e3575001ecab6f76fedfe9",
+  "collected_at": "2026-12-18T10:11:18.609786+09:00",
+  "date": "2026-12-18",
+  "source_commit": "8c05960fb7bf6440e0b281d5b48f4143d3193b4e",
   "sources": {
     "ECOS": {
       "key_present": true,
@@ -12,13 +12,10 @@
     },
     "EXIM": {
       "key_present": true,
-      "available": false,
-      "records": 0,
+      "available": true,
+      "records": 198,
       "requested_calendar_days": 45,
-      "failed_requests": 45,
-      "errors": [
-        "request_failed"
-      ]
+      "failed_requests": 0
     }
   },
   "macro": [
@@ -27,7 +24,7 @@
       "label": "한국은행 기준금리",
       "value": 3.25,
       "unit": "%",
-      "as_of": "20261214",
+      "as_of": "20261218",
       "source": "한국은행 ECOS · 한국은행 기준금리",
       "source_url": "https://ecos.bok.or.kr/",
       "change": null,
@@ -80,56 +77,56 @@
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "한국은행 기준금리",
       "DATA_VALUE": "3.25",
-      "CYCLE": "20261214",
+      "CYCLE": "20261218",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "콜금리(익일물)",
-      "DATA_VALUE": "3.296",
-      "CYCLE": "20261216",
+      "DATA_VALUE": "3.301",
+      "CYCLE": "20261217",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "KORIBOR(3개월)",
-      "DATA_VALUE": "3.7",
-      "CYCLE": "20261216",
+      "DATA_VALUE": "3.71",
+      "CYCLE": "20261217",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "CD수익률(91일)",
       "DATA_VALUE": "3.42",
-      "CYCLE": "20261216",
+      "CYCLE": "20261217",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "통안증권수익률(364일)",
-      "DATA_VALUE": "3.625",
-      "CYCLE": "20261216",
+      "DATA_VALUE": "3.632",
+      "CYCLE": "20261217",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "국고채수익률(3년)",
-      "DATA_VALUE": "3.475",
-      "CYCLE": "20261216",
+      "DATA_VALUE": "3.51",
+      "CYCLE": "20261217",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "국고채수익률(5년)",
-      "DATA_VALUE": "3.515",
-      "CYCLE": "20261216",
+      "DATA_VALUE": "3.56",
+      "CYCLE": "20261217",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "회사채수익률(3년,AA-)",
-      "DATA_VALUE": "4.171",
-      "CYCLE": "20261216",
+      "DATA_VALUE": "4.199",
+      "CYCLE": "20261217",
       "UNIT_NAME": "%"
     },
     {
@@ -205,43 +202,43 @@
     {
       "CLASS_NAME": "환율",
       "KEYSTAT_NAME": "원/달러 환율(종가)",
-      "DATA_VALUE": "1350",
-      "CYCLE": "20261216",
+      "DATA_VALUE": "1344.8",
+      "CYCLE": "20261217",
       "UNIT_NAME": "원"
     },
     {
       "CLASS_NAME": "환율",
       "KEYSTAT_NAME": "원/엔(100엔) 환율(매매기준율)",
-      "DATA_VALUE": "832.75",
-      "CYCLE": "20261217",
+      "DATA_VALUE": "835.72",
+      "CYCLE": "20261218",
       "UNIT_NAME": "원"
     },
     {
       "CLASS_NAME": "환율",
       "KEYSTAT_NAME": "원/유로 환율(매매기준율)",
-      "DATA_VALUE": "1441.17",
-      "CYCLE": "20261217",
+      "DATA_VALUE": "1448.31",
+      "CYCLE": "20261218",
       "UNIT_NAME": "원"
     },
     {
       "CLASS_NAME": "환율",
       "KEYSTAT_NAME": "원/위안 환율(종가)",
-      "DATA_VALUE": "200.94",
-      "CYCLE": "20261216",
+      "DATA_VALUE": "200.13",
+      "CYCLE": "20261217",
       "UNIT_NAME": "원"
     },
     {
       "CLASS_NAME": "주식",
       "KEYSTAT_NAME": "코스피지수",
-      "DATA_VALUE": "5039.69",
-      "CYCLE": "20261216",
+      "DATA_VALUE": "5153.66",
+      "CYCLE": "20261217",
       "UNIT_NAME": "1980.01.04=100 "
     },
     {
       "CLASS_NAME": "주식",
       "KEYSTAT_NAME": "코스닥지수",
-      "DATA_VALUE": "732.52",
-      "CYCLE": "20261216",
+      "DATA_VALUE": "743.46",
+      "CYCLE": "20261217",
       "UNIT_NAME": "1996.07.01=1000"
     },
     {
@@ -261,7 +258,7 @@
     {
       "CLASS_NAME": "채권",
       "KEYSTAT_NAME": "채권거래대금",
-      "DATA_VALUE": "50.8",
+      "DATA_VALUE": "55.2",
       "CYCLE": "202612",
       "UNIT_NAME": "조원"
     },
@@ -778,13 +775,6 @@
     }
   ],
   "rate_history": [
-    {
-      "period": "20251216",
-      "value": 2.5,
-      "unit": "연%",
-      "item": "한국은행 기준금리",
-      "source": "한국은행 ECOS"
-    },
     {
       "period": "20251217",
       "value": 2.5,
@@ -3325,6 +3315,34 @@
       "unit": "연%",
       "item": "한국은행 기준금리",
       "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261215",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261216",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261217",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261218",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
     }
   ],
   "cpi_history": [
@@ -3581,44 +3599,1527 @@
       "source": "한국은행 ECOS"
     }
   ],
-  "fx_history": [],
+  "fx_history": [
+    {
+      "date": "2026-11-03",
+      "currency": "AUD",
+      "value": 938.16,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-03",
+      "currency": "CNH",
+      "value": 202.09,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-03",
+      "currency": "EUR",
+      "value": 1499.91,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-03",
+      "currency": "GBP",
+      "value": 1797.41,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-03",
+      "currency": "JPY(100)",
+      "value": 849.03,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-03",
+      "currency": "USD",
+      "value": 1341.0,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-04",
+      "currency": "AUD",
+      "value": 933.94,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-04",
+      "currency": "CNH",
+      "value": 201.41,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-04",
+      "currency": "EUR",
+      "value": 1500.53,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-04",
+      "currency": "GBP",
+      "value": 1798.55,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-04",
+      "currency": "JPY(100)",
+      "value": 845.17,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-04",
+      "currency": "USD",
+      "value": 1341.2,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-05",
+      "currency": "AUD",
+      "value": 939.03,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-05",
+      "currency": "CNH",
+      "value": 200.52,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-05",
+      "currency": "EUR",
+      "value": 1506.14,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-05",
+      "currency": "GBP",
+      "value": 1806.39,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-05",
+      "currency": "JPY(100)",
+      "value": 846.35,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-05",
+      "currency": "USD",
+      "value": 1340.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-06",
+      "currency": "AUD",
+      "value": 929.74,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-06",
+      "currency": "CNH",
+      "value": 201.34,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-06",
+      "currency": "EUR",
+      "value": 1505.86,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-06",
+      "currency": "GBP",
+      "value": 1805.46,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-06",
+      "currency": "JPY(100)",
+      "value": 852.31,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-06",
+      "currency": "USD",
+      "value": 1342.0,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-09",
+      "currency": "AUD",
+      "value": 932.95,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-09",
+      "currency": "CNH",
+      "value": 203.43,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-09",
+      "currency": "EUR",
+      "value": 1513.65,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-09",
+      "currency": "GBP",
+      "value": 1814.09,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-09",
+      "currency": "JPY(100)",
+      "value": 856.72,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-09",
+      "currency": "USD",
+      "value": 1357.9,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-10",
+      "currency": "AUD",
+      "value": 938.42,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-10",
+      "currency": "CNH",
+      "value": 203.67,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-10",
+      "currency": "EUR",
+      "value": 1521.43,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-10",
+      "currency": "GBP",
+      "value": 1822.26,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-10",
+      "currency": "JPY(100)",
+      "value": 858.42,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-10",
+      "currency": "USD",
+      "value": 1355.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-11",
+      "currency": "AUD",
+      "value": 922.31,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-11",
+      "currency": "CNH",
+      "value": 201.74,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-11",
+      "currency": "EUR",
+      "value": 1500.47,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-11",
+      "currency": "GBP",
+      "value": 1792.97,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-11",
+      "currency": "JPY(100)",
+      "value": 846.44,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-11",
+      "currency": "USD",
+      "value": 1343.3,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-12",
+      "currency": "AUD",
+      "value": 914.9,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-12",
+      "currency": "CNH",
+      "value": 200.37,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-12",
+      "currency": "EUR",
+      "value": 1483.47,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-12",
+      "currency": "GBP",
+      "value": 1775.2,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-12",
+      "currency": "JPY(100)",
+      "value": 837.45,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-12",
+      "currency": "USD",
+      "value": 1336.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-13",
+      "currency": "AUD",
+      "value": 907.1,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-13",
+      "currency": "CNH",
+      "value": 199.98,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-13",
+      "currency": "EUR",
+      "value": 1472.97,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-13",
+      "currency": "GBP",
+      "value": 1763.5,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-13",
+      "currency": "JPY(100)",
+      "value": 833.45,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-13",
+      "currency": "USD",
+      "value": 1332.4,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-16",
+      "currency": "AUD",
+      "value": 903.98,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-16",
+      "currency": "CNH",
+      "value": 199.78,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-16",
+      "currency": "EUR",
+      "value": 1470.14,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-16",
+      "currency": "GBP",
+      "value": 1762.42,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-16",
+      "currency": "JPY(100)",
+      "value": 834.37,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-16",
+      "currency": "USD",
+      "value": 1333.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-17",
+      "currency": "AUD",
+      "value": 899.19,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-17",
+      "currency": "CNH",
+      "value": 200.12,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-17",
+      "currency": "EUR",
+      "value": 1468.63,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-17",
+      "currency": "GBP",
+      "value": 1760.4,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-17",
+      "currency": "JPY(100)",
+      "value": 837.17,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-17",
+      "currency": "USD",
+      "value": 1335.0,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-18",
+      "currency": "AUD",
+      "value": 902.35,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-18",
+      "currency": "CNH",
+      "value": 200.79,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-18",
+      "currency": "EUR",
+      "value": 1471.94,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-18",
+      "currency": "GBP",
+      "value": 1767.95,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-18",
+      "currency": "JPY(100)",
+      "value": 839.45,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-18",
+      "currency": "USD",
+      "value": 1338.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-19",
+      "currency": "AUD",
+      "value": 893.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-19",
+      "currency": "CNH",
+      "value": 199.59,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-19",
+      "currency": "EUR",
+      "value": 1460.68,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-19",
+      "currency": "GBP",
+      "value": 1750.2,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-19",
+      "currency": "JPY(100)",
+      "value": 835.23,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-19",
+      "currency": "USD",
+      "value": 1331.1,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-20",
+      "currency": "AUD",
+      "value": 885.12,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-20",
+      "currency": "CNH",
+      "value": 199.65,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-20",
+      "currency": "EUR",
+      "value": 1459.62,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-20",
+      "currency": "GBP",
+      "value": 1741.55,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-20",
+      "currency": "JPY(100)",
+      "value": 833.73,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-20",
+      "currency": "USD",
+      "value": 1330.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-23",
+      "currency": "AUD",
+      "value": 886.56,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-23",
+      "currency": "CNH",
+      "value": 200.62,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-23",
+      "currency": "EUR",
+      "value": 1467.69,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-23",
+      "currency": "GBP",
+      "value": 1750.73,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-23",
+      "currency": "JPY(100)",
+      "value": 842.95,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-23",
+      "currency": "USD",
+      "value": 1337.3,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-24",
+      "currency": "AUD",
+      "value": 892.66,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-24",
+      "currency": "CNH",
+      "value": 201.76,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-24",
+      "currency": "EUR",
+      "value": 1468.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-24",
+      "currency": "GBP",
+      "value": 1755.16,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-24",
+      "currency": "JPY(100)",
+      "value": 846.76,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-24",
+      "currency": "USD",
+      "value": 1346.6,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-25",
+      "currency": "AUD",
+      "value": 891.75,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-25",
+      "currency": "CNH",
+      "value": 201.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-25",
+      "currency": "EUR",
+      "value": 1472.72,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-25",
+      "currency": "GBP",
+      "value": 1761.46,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-25",
+      "currency": "JPY(100)",
+      "value": 843.41,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-25",
+      "currency": "USD",
+      "value": 1343.6,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-26",
+      "currency": "AUD",
+      "value": 890.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-26",
+      "currency": "CNH",
+      "value": 201.57,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-26",
+      "currency": "EUR",
+      "value": 1475.06,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-26",
+      "currency": "GBP",
+      "value": 1762.79,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-26",
+      "currency": "JPY(100)",
+      "value": 844.37,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-26",
+      "currency": "USD",
+      "value": 1343.9,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-27",
+      "currency": "AUD",
+      "value": 890.55,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-27",
+      "currency": "CNH",
+      "value": 201.43,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-27",
+      "currency": "EUR",
+      "value": 1472.94,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-27",
+      "currency": "GBP",
+      "value": 1759.68,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-27",
+      "currency": "JPY(100)",
+      "value": 842.95,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-27",
+      "currency": "USD",
+      "value": 1342.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-30",
+      "currency": "AUD",
+      "value": 891.16,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-30",
+      "currency": "CNH",
+      "value": 201.24,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-30",
+      "currency": "EUR",
+      "value": 1466.9,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-30",
+      "currency": "GBP",
+      "value": 1756.71,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-30",
+      "currency": "JPY(100)",
+      "value": 840.92,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-11-30",
+      "currency": "USD",
+      "value": 1341.1,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-01",
+      "currency": "AUD",
+      "value": 882.18,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-01",
+      "currency": "CNH",
+      "value": 199.92,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-01",
+      "currency": "EUR",
+      "value": 1451.87,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-01",
+      "currency": "GBP",
+      "value": 1739.61,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-01",
+      "currency": "JPY(100)",
+      "value": 835.39,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-01",
+      "currency": "USD",
+      "value": 1333.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-02",
+      "currency": "AUD",
+      "value": 877.48,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-02",
+      "currency": "CNH",
+      "value": 199.28,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-02",
+      "currency": "EUR",
+      "value": 1438.69,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-02",
+      "currency": "GBP",
+      "value": 1724.43,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-02",
+      "currency": "JPY(100)",
+      "value": 823.82,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-02",
+      "currency": "USD",
+      "value": 1324.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-03",
+      "currency": "AUD",
+      "value": 880.73,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-03",
+      "currency": "CNH",
+      "value": 199.06,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-03",
+      "currency": "EUR",
+      "value": 1437.23,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-03",
+      "currency": "GBP",
+      "value": 1725.72,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-03",
+      "currency": "JPY(100)",
+      "value": 824.84,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-03",
+      "currency": "USD",
+      "value": 1326.1,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-04",
+      "currency": "AUD",
+      "value": 874.96,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-04",
+      "currency": "CNH",
+      "value": 198.33,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-04",
+      "currency": "EUR",
+      "value": 1428.93,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-04",
+      "currency": "GBP",
+      "value": 1713.67,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-04",
+      "currency": "JPY(100)",
+      "value": 820.9,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-04",
+      "currency": "USD",
+      "value": 1321.0,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-07",
+      "currency": "AUD",
+      "value": 866.85,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-07",
+      "currency": "CNH",
+      "value": 197.55,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-07",
+      "currency": "EUR",
+      "value": 1425.78,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-07",
+      "currency": "GBP",
+      "value": 1710.84,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-07",
+      "currency": "JPY(100)",
+      "value": 819.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-07",
+      "currency": "USD",
+      "value": 1317.3,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-08",
+      "currency": "AUD",
+      "value": 865.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-08",
+      "currency": "CNH",
+      "value": 197.2,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-08",
+      "currency": "EUR",
+      "value": 1429.56,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-08",
+      "currency": "GBP",
+      "value": 1709.43,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-08",
+      "currency": "JPY(100)",
+      "value": 820.1,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-08",
+      "currency": "USD",
+      "value": 1315.2,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-09",
+      "currency": "AUD",
+      "value": 865.66,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-09",
+      "currency": "CNH",
+      "value": 197.5,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-09",
+      "currency": "EUR",
+      "value": 1430.37,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-09",
+      "currency": "GBP",
+      "value": 1713.49,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-09",
+      "currency": "JPY(100)",
+      "value": 819.13,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-09",
+      "currency": "USD",
+      "value": 1316.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-10",
+      "currency": "AUD",
+      "value": 870.87,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-10",
+      "currency": "CNH",
+      "value": 197.62,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-10",
+      "currency": "EUR",
+      "value": 1437.48,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-10",
+      "currency": "GBP",
+      "value": 1722.27,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-10",
+      "currency": "JPY(100)",
+      "value": 819.44,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-10",
+      "currency": "USD",
+      "value": 1320.0,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "AUD",
+      "value": 858.0,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "CNH",
+      "value": 197.73,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "EUR",
+      "value": 1420.29,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "GBP",
+      "value": 1703.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "JPY(100)",
+      "value": 816.53,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-11",
+      "currency": "USD",
+      "value": 1319.6,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-14",
+      "currency": "AUD",
+      "value": 868.34,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-14",
+      "currency": "CNH",
+      "value": 199.39,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-14",
+      "currency": "EUR",
+      "value": 1436.42,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-14",
+      "currency": "GBP",
+      "value": 1720.3,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-14",
+      "currency": "JPY(100)",
+      "value": 824.82,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-14",
+      "currency": "USD",
+      "value": 1331.5,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-15",
+      "currency": "AUD",
+      "value": 852.76,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-15",
+      "currency": "CNH",
+      "value": 197.57,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-15",
+      "currency": "EUR",
+      "value": 1419.42,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-15",
+      "currency": "GBP",
+      "value": 1697.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-15",
+      "currency": "JPY(100)",
+      "value": 816.57,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-15",
+      "currency": "USD",
+      "value": 1321.5,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-16",
+      "currency": "AUD",
+      "value": 859.72,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-16",
+      "currency": "CNH",
+      "value": 199.48,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-16",
+      "currency": "EUR",
+      "value": 1437.68,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-16",
+      "currency": "GBP",
+      "value": 1715.64,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-16",
+      "currency": "JPY(100)",
+      "value": 825.58,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-16",
+      "currency": "USD",
+      "value": 1335.7,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-17",
+      "currency": "AUD",
+      "value": 862.76,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-17",
+      "currency": "CNH",
+      "value": 200.82,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-17",
+      "currency": "EUR",
+      "value": 1441.17,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-17",
+      "currency": "GBP",
+      "value": 1723.28,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-17",
+      "currency": "JPY(100)",
+      "value": 832.75,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    },
+    {
+      "date": "2026-12-17",
+      "currency": "USD",
+      "value": 1350.8,
+      "unit": "원",
+      "source": "한국수출입은행 매매기준율"
+    }
+  ],
   "fx": [
     {
       "currency": "USD",
-      "latest": null
+      "latest": 1350.8,
+      "as_of": "2026-12-17",
+      "previous_as_of": "2026-12-16",
+      "change": 15.1,
+      "change_percent": 1.1305,
+      "window": {
+        "start": "2026-11-03",
+        "end": "2026-12-17",
+        "observations": 33,
+        "first": 1341.0,
+        "latest": 1350.8,
+        "change": 9.8,
+        "minimum": 1315.2,
+        "maximum": 1357.9,
+        "mean": 1334.830303,
+        "unit": "원"
+      }
     },
     {
       "currency": "EUR",
-      "latest": null
+      "latest": 1441.17,
+      "as_of": "2026-12-17",
+      "previous_as_of": "2026-12-16",
+      "change": 3.49,
+      "change_percent": 0.2428,
+      "window": {
+        "start": "2026-11-03",
+        "end": "2026-12-17",
+        "observations": 33,
+        "first": 1499.91,
+        "latest": 1441.17,
+        "change": -58.74,
+        "minimum": 1419.42,
+        "maximum": 1521.43,
+        "mean": 1463.467879,
+        "unit": "원"
+      }
     },
     {
       "currency": "JPY(100)",
-      "latest": null
+      "latest": 832.75,
+      "as_of": "2026-12-17",
+      "previous_as_of": "2026-12-16",
+      "change": 7.17,
+      "change_percent": 0.8685,
+      "window": {
+        "start": "2026-11-03",
+        "end": "2026-12-17",
+        "observations": 33,
+        "first": 849.03,
+        "latest": 832.75,
+        "change": -16.28,
+        "minimum": 816.53,
+        "maximum": 858.42,
+        "mean": 835.34,
+        "unit": "원"
+      }
     },
     {
       "currency": "CNH",
-      "latest": null
+      "latest": 200.82,
+      "as_of": "2026-12-17",
+      "previous_as_of": "2026-12-16",
+      "change": 1.34,
+      "change_percent": 0.6717,
+      "window": {
+        "start": "2026-11-03",
+        "end": "2026-12-17",
+        "observations": 33,
+        "first": 202.09,
+        "latest": 200.82,
+        "change": -1.27,
+        "minimum": 197.2,
+        "maximum": 203.67,
+        "mean": 200.128788,
+        "unit": "원"
+      }
     },
     {
       "currency": "GBP",
-      "latest": null
+      "latest": 1723.28,
+      "as_of": "2026-12-17",
+      "previous_as_of": "2026-12-16",
+      "change": 7.64,
+      "change_percent": 0.4453,
+      "window": {
+        "start": "2026-11-03",
+        "end": "2026-12-17",
+        "observations": 33,
+        "first": 1797.41,
+        "latest": 1723.28,
+        "change": -74.13,
+        "minimum": 1697.8,
+        "maximum": 1822.26,
+        "mean": 1752.277576,
+        "unit": "원"
+      }
     },
     {
       "currency": "AUD",
-      "latest": null
+      "latest": 862.76,
+      "as_of": "2026-12-17",
+      "previous_as_of": "2026-12-16",
+      "change": 3.04,
+      "change_percent": 0.3536,
+      "window": {
+        "start": "2026-11-03",
+        "end": "2026-12-17",
+        "observations": 33,
+        "first": 938.16,
+        "latest": 862.76,
+        "change": -75.4,
+        "minimum": 852.76,
+        "maximum": 939.03,
+        "mean": 893.044848,
+        "unit": "원"
+      }
     }
   ],
   "diagnostics": [],
   "rate_analysis": {
-    "start": "20251216",
-    "end": "20261214",
-    "observations": 364,
+    "start": "20251217",
+    "end": "20261218",
+    "observations": 367,
     "first": 2.5,
     "latest": 3.25,
     "change": 0.75,
     "minimum": 2.5,
     "maximum": 3.25,
-    "mean": 2.692995,
+    "mean": 2.699591,
     "unit": "연%"
   },
   "cpi_analysis": {
@@ -3634,5 +5135,5 @@
     "unit": "2020=100"
   },
   "usable": true,
-  "both_sources_available": false
+  "both_sources_available": true
 }
