@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "kind": "official-sources-only",
-  "collected_at": "2026-12-22T11:58:52.508243+09:00",
-  "date": "2026-12-22",
-  "source_commit": "50b5d7cdd815ea3c0e6b6555ff8f8bed19dad0f9",
+  "collected_at": "2026-12-23T10:56:11.787332+09:00",
+  "date": "2026-12-23",
+  "source_commit": "4fdec5a1a6936a9fdb317823dbdb1aa0df020455",
   "sources": {
     "ECOS": {
       "key_present": true,
@@ -24,7 +24,7 @@
       "label": "한국은행 기준금리",
       "value": 3.25,
       "unit": "%",
-      "as_of": "20261219",
+      "as_of": "20261220",
       "source": "한국은행 ECOS · 한국은행 기준금리",
       "source_url": "https://ecos.bok.or.kr/",
       "change": null,
@@ -77,56 +77,56 @@
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "한국은행 기준금리",
       "DATA_VALUE": "3.25",
-      "CYCLE": "20261219",
+      "CYCLE": "20261220",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "콜금리(익일물)",
-      "DATA_VALUE": "3.266",
-      "CYCLE": "20261221",
+      "DATA_VALUE": "3.268",
+      "CYCLE": "20261222",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "KORIBOR(3개월)",
-      "DATA_VALUE": "3.72",
-      "CYCLE": "20261221",
+      "DATA_VALUE": "3.71",
+      "CYCLE": "20261222",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "CD수익률(91일)",
       "DATA_VALUE": "3.42",
-      "CYCLE": "20261221",
+      "CYCLE": "20261222",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "통안증권수익률(364일)",
-      "DATA_VALUE": "3.626",
-      "CYCLE": "20261221",
+      "DATA_VALUE": "3.607",
+      "CYCLE": "20261222",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "국고채수익률(3년)",
-      "DATA_VALUE": "3.528",
-      "CYCLE": "20261221",
+      "DATA_VALUE": "3.475",
+      "CYCLE": "20261222",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "국고채수익률(5년)",
-      "DATA_VALUE": "3.6",
-      "CYCLE": "20261221",
+      "DATA_VALUE": "3.557",
+      "CYCLE": "20261222",
       "UNIT_NAME": "%"
     },
     {
       "CLASS_NAME": "시장금리",
       "KEYSTAT_NAME": "회사채수익률(3년,AA-)",
-      "DATA_VALUE": "4.212",
-      "CYCLE": "20261221",
+      "DATA_VALUE": "4.162",
+      "CYCLE": "20261222",
       "UNIT_NAME": "%"
     },
     {
@@ -202,43 +202,43 @@
     {
       "CLASS_NAME": "환율",
       "KEYSTAT_NAME": "원/달러 환율(종가)",
-      "DATA_VALUE": "1332.4",
-      "CYCLE": "20261221",
+      "DATA_VALUE": "1339.3",
+      "CYCLE": "20261222",
       "UNIT_NAME": "원"
     },
     {
       "CLASS_NAME": "환율",
       "KEYSTAT_NAME": "원/엔(100엔) 환율(매매기준율)",
-      "DATA_VALUE": "827.01",
-      "CYCLE": "20261222",
+      "DATA_VALUE": "827.62",
+      "CYCLE": "20261223",
       "UNIT_NAME": "원"
     },
     {
       "CLASS_NAME": "환율",
       "KEYSTAT_NAME": "원/유로 환율(매매기준율)",
-      "DATA_VALUE": "1431.21",
-      "CYCLE": "20261222",
+      "DATA_VALUE": "1431.37",
+      "CYCLE": "20261223",
       "UNIT_NAME": "원"
     },
     {
       "CLASS_NAME": "환율",
       "KEYSTAT_NAME": "원/위안 환율(종가)",
-      "DATA_VALUE": "198.65",
-      "CYCLE": "20261221",
+      "DATA_VALUE": "199.61",
+      "CYCLE": "20261222",
       "UNIT_NAME": "원"
     },
     {
       "CLASS_NAME": "주식",
       "KEYSTAT_NAME": "코스피지수",
-      "DATA_VALUE": "5290.34",
-      "CYCLE": "20261221",
+      "DATA_VALUE": "5173.41",
+      "CYCLE": "20261222",
       "UNIT_NAME": "1980.01.04=100 "
     },
     {
       "CLASS_NAME": "주식",
       "KEYSTAT_NAME": "코스닥지수",
-      "DATA_VALUE": "759.19",
-      "CYCLE": "20261221",
+      "DATA_VALUE": "744.27",
+      "CYCLE": "20261222",
       "UNIT_NAME": "1996.07.01=1000"
     },
     {
@@ -258,7 +258,7 @@
     {
       "CLASS_NAME": "채권",
       "KEYSTAT_NAME": "채권거래대금",
-      "DATA_VALUE": "64",
+      "DATA_VALUE": "67.3",
       "CYCLE": "202612",
       "UNIT_NAME": "조원"
     },
@@ -775,13 +775,6 @@
     }
   ],
   "rate_history": [
-    {
-      "period": "20251221",
-      "value": 2.5,
-      "unit": "연%",
-      "item": "한국은행 기준금리",
-      "source": "한국은행 ECOS"
-    },
     {
       "period": "20251222",
       "value": 2.5,
@@ -3322,6 +3315,13 @@
       "unit": "연%",
       "item": "한국은행 기준금리",
       "source": "한국은행 ECOS"
+    },
+    {
+      "period": "20261220",
+      "value": 3.25,
+      "unit": "연%",
+      "item": "한국은행 기준금리",
+      "source": "한국은행 ECOS"
     }
   ],
   "cpi_history": [
@@ -5048,15 +5048,15 @@
   ],
   "diagnostics": [],
   "rate_analysis": {
-    "start": "20251221",
-    "end": "20261219",
+    "start": "20251222",
+    "end": "20261220",
     "observations": 364,
     "first": 2.5,
     "latest": 3.25,
     "change": 0.75,
     "minimum": 2.5,
     "maximum": 3.25,
-    "mean": 2.703297,
+    "mean": 2.705357,
     "unit": "연%"
   },
   "cpi_analysis": {
