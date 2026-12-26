@@ -1,0 +1,7 @@
+﻿currency,latest,as_of,previous_as_of,change,change_percent,window
+USD,1338.2,2026-12-24,2026-12-23,0.6,0.0449,"{'start': '2026-12-14', 'end': '2026-12-24', 'observations': 9, 'first': 1331.5, 'latest': 1338.2, 'change': 6.7, 'minimum': 1321.5, 'maximum': 1350.8, 'mean': 1338.144444, 'unit': '원'}"
+EUR,1428.39,2026-12-24,2026-12-23,-2.98,-0.2082,"{'start': '2026-12-14', 'end': '2026-12-24', 'observations': 9, 'first': 1436.42, 'latest': 1428.39, 'change': -8.03, 'minimum': 1419.42, 'maximum': 1448.31, 'mean': 1433.886667, 'unit': '원'}"
+JPY(100),826.79,2026-12-24,2026-12-23,-0.83,-0.1003,"{'start': '2026-12-14', 'end': '2026-12-24', 'observations': 9, 'first': 824.82, 'latest': 826.79, 'change': 1.97, 'minimum': 816.57, 'maximum': 835.72, 'mean': 827.303333, 'unit': '원'}"
+CNH,199.35,2026-12-24,2026-12-23,-0.06,-0.0301,"{'start': '2026-12-14', 'end': '2026-12-24', 'observations': 9, 'first': 199.39, 'latest': 199.35, 'change': -0.04, 'minimum': 197.57, 'maximum': 200.82, 'mean': 199.54, 'unit': '원'}"
+GBP,1706.54,2026-12-24,2026-12-23,-4.92,-0.2875,"{'start': '2026-12-14', 'end': '2026-12-24', 'observations': 9, 'first': 1720.3, 'latest': 1706.54, 'change': -13.76, 'minimum': 1697.8, 'maximum': 1726.52, 'mean': 1713.615556, 'unit': '원'}"
+AUD,870.03,2026-12-24,2026-12-23,0.05,0.0057,"{'start': '2026-12-14', 'end': '2026-12-24', 'observations': 9, 'first': 868.34, 'latest': 870.03, 'change': 1.69, 'minimum': 852.76, 'maximum': 870.28, 'mean': 865.377778, 'unit': '원'}"
